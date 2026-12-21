@@ -9,7 +9,7 @@ export const site = {
   phoneDisplay: "+92 307 2684137",
   github: "https://github.com/WasifAliWasif7869",
   linkedin: "https://www.linkedin.com/in/wasif-ali-wasif",
-  resume: "",
+  resume: "/Wasif-Ali-Resume.pdf",
   locale: "en_US",
 };
 
