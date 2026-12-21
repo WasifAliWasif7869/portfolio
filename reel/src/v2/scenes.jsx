@@ -144,7 +144,7 @@ export const Outro = ({ tiles }) => {
             <Pop key={c} delay={18 + i * 2} y={12}><Chip color={i % 2 ? C.a2 : C.a1}>{c}</Chip></Pop>
           ))}
         </div>
-        <Pop delay={34}><div style={{ marginTop: 36, fontSize: 32, fontFamily: MONO, color: C.text, padding: "10px 22px", borderRadius: 12, border: `1px solid ${C.a1}55`, background: `${C.a1}10` }}>wasifali.net</div></Pop>
+        <Pop delay={34}><div style={{ marginTop: 36, fontSize: 32, fontFamily: MONO, color: C.text, padding: "10px 22px", borderRadius: 12, border: `1px solid ${C.a1}55`, background: `${C.a1}10` }}>portfolio.wasifali.net</div></Pop>
       </AbsoluteFill>
     </AbsoluteFill>
   );

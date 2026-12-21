@@ -1,8 +1,8 @@
-# wasifali.net
+# portfolio.wasifali.net
 
 Personal portfolio of Wasif Ali, a senior full-stack engineer. It's a static Astro site with a product reel, case studies for three projects, and an animated constellation background. It ships about 7 KB of JavaScript.
 
-Live: [wasifali.net](https://wasifali.net)
+Live: [portfolio.wasifali.net](https://portfolio.wasifali.net)
 
 ## Stack
 

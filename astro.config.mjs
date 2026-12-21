@@ -3,7 +3,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://wasifali.net",
+  site: "https://portfolio.wasifali.net",
   trailingSlash: "never",
   server: { allowedHosts: [".wasifali.net"] },
   build: { format: "file", inlineStylesheets: "always" },
