@@ -87,4 +87,34 @@ ffmpeg -i out/reel.mp4 -c:v libsvtav1 -preset 6 -crf 42 -an ../public/video/reel
 
 ## Deployment
 
-`pnpm build` writes a fully static site to `dist/`, which can be served by any static host or web server.
+The site is served from the Cloudflare R2 bucket `portfolio` at [portfolio.wasifali.net](https://portfolio.wasifali.net).
+
+```sh
+pnpm release
+```
+
+That one command:
+
+1. Builds the site (`pnpm build`).
+2. Uploads only the files that changed since the last release to R2, with the right content type and cache headers.
+3. Clears the Cloudflare cache for `portfolio.wasifali.net` so visitors get the new version straight away.
+
+Options: `pnpm release --skip-build` uploads the existing `dist/`, and `pnpm release --force` re-uploads every file.
+
+### One-time setup
+
+- Log Wrangler in to your Cloudflare account: `npx wrangler login`.
+- Copy `.env.example` to `.env` and set `PORTFOLIO_CF_TOKEN` to an API token for the `wasifali.net` zone with the **Cache Purge** permission. Without it the upload still works, but the cache isn't cleared.
+
+`.env` and `.deploy-manifest.json` (the record of what was uploaded) are git-ignored. Files deleted from the site stay in the bucket. Remove them in the R2 dashboard if needed.
+
+### Caching
+
+| Files | Browser | Cloudflare edge |
+|---|---|---|
+| `_astro/*` (hashed CSS, JS, images) | 1 year, immutable | 1 year |
+| HTML pages | revalidates every visit | 30 days, cleared on each release |
+| `video/*` | 7 days | 30 days, cleared on each release |
+| Everything else (`og.png`, `robots.txt`, sitemap…) | 1 hour | 30 days, cleared on each release |
+
+The edge TTL comes from a Cache Rule on the `wasifali.net` zone, and two URL Rewrite rules map `/` to `/index.html` and `/projects/x` to `/projects/x.html`, because R2 serves exact file names only.

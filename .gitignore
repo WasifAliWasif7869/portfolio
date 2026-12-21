@@ -5,3 +5,5 @@ dist
 reel/clips
 reel/public/c2
 reel/out
+.env
+.deploy-manifest.json
