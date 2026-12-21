@@ -1,0 +1,28 @@
+<script>
+  import { animate } from "motion/mini";
+  import { inView, stagger } from "motion";
+
+  const root = document.documentElement;
+  root.dataset.motion = "ready";
+
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const ease = [0.22, 1, 0.36, 1] as const;
+
+    inView(
+      "[data-reveal]",
+      (element) => {
+        animate(element, { opacity: [0, 1], transform: ["translateY(28px)", "translateY(0)"] }, { duration: 0.8, ease });
+      },
+      { margin: "0px 0px -12% 0px" },
+    );
+
+    inView(
+      "[data-reveal-group]",
+      (group) => {
+        const items = group.querySelectorAll<HTMLElement>("[data-reveal-item]");
+        animate(items, { opacity: [0, 1], transform: ["translateY(22px)", "translateY(0)"] }, { duration: 0.7, ease, delay: stagger(0.09) });
+      },
+      { margin: "0px 0px -8% 0px" },
+    );
+  }
+</script>

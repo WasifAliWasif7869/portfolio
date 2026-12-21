@@ -1,0 +1,2683 @@
+{
+ "cv-analytics": {
+  "src": "c2/cv-analytics.mp4",
+  "duration": 24.466667,
+  "events": [
+   {
+    "t": 0.539,
+    "type": "move",
+    "x": 136,
+    "y": 539,
+    "label": "Open Analytics"
+   },
+   {
+    "t": 1.608,
+    "type": "click",
+    "x": 136,
+    "y": 539,
+    "label": "Open Analytics"
+   },
+   {
+    "t": 3.105,
+    "type": "move",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 4.399,
+    "type": "click",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 5.197,
+    "type": "nav",
+    "x": 1217,
+    "y": 108,
+    "label": "Analytics (maximized)"
+   },
+   {
+    "t": 6.764,
+    "type": "move",
+    "x": 162,
+    "y": 305,
+    "label": "Range: 7 days"
+   },
+   {
+    "t": 7.98,
+    "type": "click",
+    "x": 162,
+    "y": 305,
+    "label": "Range: 7 days"
+   },
+   {
+    "t": 9.291,
+    "type": "move",
+    "x": 226,
+    "y": 305,
+    "label": "Range: 30 days"
+   },
+   {
+    "t": 10.016,
+    "type": "click",
+    "x": 226,
+    "y": 305,
+    "label": "Range: 30 days"
+   },
+   {
+    "t": 11.36,
+    "type": "move",
+    "x": 293,
+    "y": 305,
+    "label": "Range: 90 days"
+   },
+   {
+    "t": 12.152,
+    "type": "click",
+    "x": 293,
+    "y": 305,
+    "label": "Range: 90 days"
+   },
+   {
+    "t": 13.489,
+    "type": "move",
+    "x": 369,
+    "y": 305,
+    "label": "Range: 12 months"
+   },
+   {
+    "t": 14.184,
+    "type": "click",
+    "x": 369,
+    "y": 305,
+    "label": "Range: 12 months"
+   },
+   {
+    "t": 15.484,
+    "type": "move",
+    "x": 500,
+    "y": 400,
+    "label": "Ingestion chart"
+   },
+   {
+    "t": 15.987,
+    "type": "move",
+    "x": 420,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 16.605,
+    "type": "move",
+    "x": 520,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 17.223,
+    "type": "move",
+    "x": 640,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 17.839,
+    "type": "move",
+    "x": 760,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 18.453,
+    "type": "move",
+    "x": 1100,
+    "y": 400,
+    "label": "Storage growth"
+   },
+   {
+    "t": 19.037,
+    "type": "move",
+    "x": 1000,
+    "y": 380,
+    "label": ""
+   },
+   {
+    "t": 19.673,
+    "type": "move",
+    "x": 1150,
+    "y": 380,
+    "label": ""
+   },
+   {
+    "t": 20.291,
+    "type": "move",
+    "x": 1300,
+    "y": 380,
+    "label": ""
+   },
+   {
+    "t": 20.906,
+    "type": "scroll",
+    "x": 1300,
+    "y": 380,
+    "label": "Scroll analytics"
+   }
+  ],
+  "size": 3447873
+ },
+ "cv-apps": {
+  "src": "c2/cv-apps.mp4",
+  "duration": 24.833333,
+  "events": [
+   {
+    "t": 0.596,
+    "type": "move",
+    "x": 136,
+    "y": 659,
+    "label": "Open Account Settings"
+   },
+   {
+    "t": 1.672,
+    "type": "click",
+    "x": 136,
+    "y": 659,
+    "label": "Open Account Settings"
+   },
+   {
+    "t": 3.107,
+    "type": "move",
+    "x": 997,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 4.469,
+    "type": "click",
+    "x": 997,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 5.284,
+    "type": "nav",
+    "x": 997,
+    "y": 108,
+    "label": "Account Settings (maximized)"
+   },
+   {
+    "t": 6.786,
+    "type": "move",
+    "x": 700,
+    "y": 300,
+    "label": "Profile and plan"
+   },
+   {
+    "t": 8.341,
+    "type": "move",
+    "x": 185,
+    "y": 262,
+    "label": "Settings section"
+   },
+   {
+    "t": 9.258,
+    "type": "click",
+    "x": 185,
+    "y": 262,
+    "label": "Settings section"
+   },
+   {
+    "t": 10.764,
+    "type": "move",
+    "x": 185,
+    "y": 300,
+    "label": "Settings section"
+   },
+   {
+    "t": 11.636,
+    "type": "click",
+    "x": 185,
+    "y": 300,
+    "label": "Settings section"
+   },
+   {
+    "t": 13.157,
+    "type": "move",
+    "x": 185,
+    "y": 338,
+    "label": "Settings section"
+   },
+   {
+    "t": 13.868,
+    "type": "click",
+    "x": 185,
+    "y": 338,
+    "label": "Settings section"
+   },
+   {
+    "t": 15.359,
+    "type": "move",
+    "x": 1419,
+    "y": 52,
+    "label": "Close"
+   },
+   {
+    "t": 16.477,
+    "type": "click",
+    "x": 1419,
+    "y": 52,
+    "label": "Close"
+   },
+   {
+    "t": 17.468,
+    "type": "move",
+    "x": 36,
+    "y": 64,
+    "label": "App grid"
+   },
+   {
+    "t": 18.72,
+    "type": "click",
+    "x": 36,
+    "y": 64,
+    "label": "App grid"
+   },
+   {
+    "t": 19.067,
+    "type": "nav",
+    "x": 36,
+    "y": 64,
+    "label": "All apps"
+   },
+   {
+    "t": 20.569,
+    "type": "move",
+    "x": 500,
+    "y": 300,
+    "label": "Apps"
+   },
+   {
+    "t": 21.772,
+    "type": "move",
+    "x": 900,
+    "y": 300,
+    "label": "Apps"
+   }
+  ],
+  "size": 6742597
+ },
+ "cv-chat": {
+  "src": "c2/cv-chat.mp4",
+  "duration": 88.666667,
+  "events": [
+   {
+    "t": 0.561,
+    "type": "move",
+    "x": 136,
+    "y": 427,
+    "label": "Open Chat with AI"
+   },
+   {
+    "t": 1.676,
+    "type": "click",
+    "x": 136,
+    "y": 427,
+    "label": "Open Chat with AI"
+   },
+   {
+    "t": 3.156,
+    "type": "move",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 4.495,
+    "type": "click",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 5.301,
+    "type": "nav",
+    "x": 1217,
+    "y": 108,
+    "label": "Chat with AI (maximized)"
+   },
+   {
+    "t": 5.36,
+    "type": "move",
+    "x": 201,
+    "y": 101,
+    "label": "New chat"
+   },
+   {
+    "t": 6.555,
+    "type": "click",
+    "x": 201,
+    "y": 101,
+    "label": "New chat"
+   },
+   {
+    "t": 6.938,
+    "type": "move",
+    "x": 884,
+    "y": 790,
+    "label": "Prompt box"
+   },
+   {
+    "t": 8.172,
+    "type": "click",
+    "x": 884,
+    "y": 790,
+    "label": "Prompt box"
+   },
+   {
+    "t": 8.523,
+    "type": "type-start",
+    "x": 884,
+    "y": 790,
+    "label": "Type prompt"
+   },
+   {
+    "t": 13.912,
+    "type": "type-end",
+    "x": 884,
+    "y": 790,
+    "label": "Type prompt"
+   },
+   {
+    "t": 13.935,
+    "type": "stream-start",
+    "x": 884,
+    "y": 790,
+    "label": "Prompt sent"
+   },
+   {
+    "t": 13.935,
+    "type": "wait-start",
+    "x": 884,
+    "y": 790,
+    "label": "Waiting for first token"
+   },
+   {
+    "t": 64,
+    "type": "nav",
+    "x": 720,
+    "y": 500,
+    "label": "Tool call results: matching files appear"
+   },
+   {
+    "t": 66.4,
+    "type": "wait-end",
+    "x": 720,
+    "y": 500,
+    "label": "Waiting for first token (searching files, model fallback)"
+   },
+   {
+    "t": 66.5,
+    "type": "first-token",
+    "x": 720,
+    "y": 500,
+    "label": "Answer streaming"
+   },
+   {
+    "t": 72.236,
+    "type": "stream-end",
+    "x": 884,
+    "y": 790,
+    "label": "Answer complete"
+   },
+   {
+    "t": 73.437,
+    "type": "move",
+    "x": 900,
+    "y": 450,
+    "label": "Answer"
+   },
+   {
+    "t": 74.106,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": "Back to top of answer"
+   },
+   {
+    "t": 76.104,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": "Scroll through answer"
+   },
+   {
+    "t": 77.878,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 79.677,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 81.511,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 83.279,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 85.026,
+    "type": "scroll",
+    "x": 900,
+    "y": 450,
+    "label": ""
+   }
+  ],
+  "size": 10748882
+ },
+ "cv-desktop": {
+  "src": "c2/cv-desktop.mp4",
+  "duration": 41.633333,
+  "events": [
+   {
+    "t": 0.649,
+    "type": "move",
+    "x": 136,
+    "y": 91,
+    "label": "Desktop icon: Files"
+   },
+   {
+    "t": 1.764,
+    "type": "move",
+    "x": 136,
+    "y": 203,
+    "label": "Desktop icon: Browser"
+   },
+   {
+    "t": 2.533,
+    "type": "move",
+    "x": 136,
+    "y": 323,
+    "label": "Desktop icon: Smart Search"
+   },
+   {
+    "t": 3.312,
+    "type": "move",
+    "x": 136,
+    "y": 427,
+    "label": "Desktop icon: Chat with AI"
+   },
+   {
+    "t": 4.067,
+    "type": "move",
+    "x": 136,
+    "y": 539,
+    "label": "Desktop icon: Analytics"
+   },
+   {
+    "t": 4.85,
+    "type": "move",
+    "x": 136,
+    "y": 91,
+    "label": "Open Files"
+   },
+   {
+    "t": 5.825,
+    "type": "click",
+    "x": 136,
+    "y": 91,
+    "label": "Open Files"
+   },
+   {
+    "t": 7.367,
+    "type": "move",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 8.554,
+    "type": "click",
+    "x": 1217,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 9.367,
+    "type": "nav",
+    "x": 1217,
+    "y": 108,
+    "label": "Files app (maximized)"
+   },
+   {
+    "t": 10.314,
+    "type": "move",
+    "x": 458,
+    "y": 237,
+    "label": "Audio file"
+   },
+   {
+    "t": 11.581,
+    "type": "move",
+    "x": 344,
+    "y": 243,
+    "label": "Open video"
+   },
+   {
+    "t": 12.325,
+    "type": "click",
+    "x": 344,
+    "y": 243,
+    "label": "Open video"
+   },
+   {
+    "t": 12.818,
+    "type": "nav",
+    "x": 344,
+    "y": 243,
+    "label": "Video player"
+   },
+   {
+    "t": 14.08,
+    "type": "move",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 15.064,
+    "type": "click",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 15.931,
+    "type": "move",
+    "x": 756,
+    "y": 487,
+    "label": "Play video"
+   },
+   {
+    "t": 16.836,
+    "type": "click",
+    "x": 756,
+    "y": 487,
+    "label": "Play video"
+   },
+   {
+    "t": 17.165,
+    "type": "wait-start",
+    "x": 756,
+    "y": 487,
+    "label": "Video plays"
+   },
+   {
+    "t": 21.665,
+    "type": "wait-end",
+    "x": 756,
+    "y": 487,
+    "label": "Video plays"
+   },
+   {
+    "t": 21.688,
+    "type": "move",
+    "x": 760,
+    "y": 700,
+    "label": "Player controls"
+   },
+   {
+    "t": 23.758,
+    "type": "move",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 25.346,
+    "type": "click",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 26.564,
+    "type": "move",
+    "x": 458,
+    "y": 237,
+    "label": "Open audio"
+   },
+   {
+    "t": 27.726,
+    "type": "click",
+    "x": 458,
+    "y": 237,
+    "label": "Open audio"
+   },
+   {
+    "t": 28.221,
+    "type": "nav",
+    "x": 458,
+    "y": 237,
+    "label": "Audio player"
+   },
+   {
+    "t": 29.482,
+    "type": "move",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 30.468,
+    "type": "click",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 34.815,
+    "type": "move",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 35.639,
+    "type": "click",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 36.831,
+    "type": "move",
+    "x": 1384,
+    "y": 99,
+    "label": "List view"
+   },
+   {
+    "t": 37.525,
+    "type": "click",
+    "x": 1384,
+    "y": 99,
+    "label": "List view"
+   },
+   {
+    "t": 39.131,
+    "type": "move",
+    "x": 1358,
+    "y": 99,
+    "label": "Grid view"
+   },
+   {
+    "t": 39.851,
+    "type": "click",
+    "x": 1358,
+    "y": 99,
+    "label": "Grid view"
+   }
+  ],
+  "size": 29970258
+ },
+ "cv-rbi": {
+  "src": "c2/cv-rbi.mp4",
+  "duration": 59.333333,
+  "events": [
+   {
+    "t": 0.718,
+    "type": "move",
+    "x": 136,
+    "y": 203,
+    "label": "Open Browser"
+   },
+   {
+    "t": 1.875,
+    "type": "click",
+    "x": 136,
+    "y": 203,
+    "label": "Open Browser"
+   },
+   {
+    "t": 3.445,
+    "type": "move",
+    "x": 997,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 4.801,
+    "type": "click",
+    "x": 997,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 5.59,
+    "type": "nav",
+    "x": 997,
+    "y": 108,
+    "label": "Browser app (maximized)"
+   },
+   {
+    "t": 6.348,
+    "type": "move",
+    "x": 955,
+    "y": 467,
+    "label": "Anonymous isolated session"
+   },
+   {
+    "t": 7.167,
+    "type": "click",
+    "x": 955,
+    "y": 467,
+    "label": "Anonymous isolated session"
+   },
+   {
+    "t": 7.595,
+    "type": "wait-start",
+    "x": 955,
+    "y": 467,
+    "label": "Starting isolated container + WebRTC"
+   },
+   {
+    "t": 20.093,
+    "type": "wait-end",
+    "x": 955,
+    "y": 467,
+    "label": "Starting isolated container + WebRTC"
+   },
+   {
+    "t": 20.093,
+    "type": "nav",
+    "x": 955,
+    "y": 467,
+    "label": "WebRTC stream connected"
+   },
+   {
+    "t": 21.364,
+    "type": "move",
+    "x": 660,
+    "y": 147,
+    "label": "Remote address bar"
+   },
+   {
+    "t": 22.225,
+    "type": "click",
+    "x": 660,
+    "y": 147,
+    "label": "Remote address bar"
+   },
+   {
+    "t": 22.568,
+    "type": "type-start",
+    "x": 660,
+    "y": 147,
+    "label": "Type youtube.com"
+   },
+   {
+    "t": 23.887,
+    "type": "type-end",
+    "x": 660,
+    "y": 147,
+    "label": "Type youtube.com"
+   },
+   {
+    "t": 23.895,
+    "type": "nav",
+    "x": 660,
+    "y": 147,
+    "label": "YouTube loads in isolated Chrome"
+   },
+   {
+    "t": 28.979,
+    "type": "move",
+    "x": 715,
+    "y": 182,
+    "label": "YouTube search"
+   },
+   {
+    "t": 29.71,
+    "type": "click",
+    "x": 715,
+    "y": 182,
+    "label": "YouTube search"
+   },
+   {
+    "t": 30.053,
+    "type": "type-start",
+    "x": 715,
+    "y": 182,
+    "label": "Search YouTube"
+   },
+   {
+    "t": 32.108,
+    "type": "type-end",
+    "x": 715,
+    "y": 182,
+    "label": "Search YouTube"
+   },
+   {
+    "t": 37.628,
+    "type": "nav",
+    "x": 715,
+    "y": 182,
+    "label": "YouTube results"
+   },
+   {
+    "t": 37.628,
+    "type": "move",
+    "x": 575,
+    "y": 345,
+    "label": "Result"
+   },
+   {
+    "t": 39.02,
+    "type": "move",
+    "x": 575,
+    "y": 766,
+    "label": "Blender's Big Buck Bunny"
+   },
+   {
+    "t": 40.498,
+    "type": "click",
+    "x": 575,
+    "y": 766,
+    "label": "Open video"
+   },
+   {
+    "t": 40.543,
+    "type": "wait-start",
+    "x": 575,
+    "y": 766,
+    "label": "Video loading"
+   },
+   {
+    "t": 44.547,
+    "type": "wait-end",
+    "x": 575,
+    "y": 766,
+    "label": "Video loading"
+   },
+   {
+    "t": 44.548,
+    "type": "nav",
+    "x": 575,
+    "y": 766,
+    "label": "Video playing over WebRTC"
+   },
+   {
+    "t": 44.548,
+    "type": "move",
+    "x": 760,
+    "y": 420,
+    "label": "Playback"
+   },
+   {
+    "t": 51.487,
+    "type": "move",
+    "x": 1000,
+    "y": 600,
+    "label": "Scroll page"
+   },
+   {
+    "t": 52.244,
+    "type": "scroll",
+    "x": 1000,
+    "y": 600,
+    "label": "Scroll remote page"
+   },
+   {
+    "t": 55.653,
+    "type": "scroll",
+    "x": 1000,
+    "y": 600,
+    "label": "Scroll back"
+   }
+  ],
+  "size": 26026624
+ },
+ "cv-search": {
+  "src": "c2/cv-search.mp4",
+  "duration": 49.4,
+  "events": [
+   {
+    "t": 0.639,
+    "type": "move",
+    "x": 136,
+    "y": 323,
+    "label": "Open Smart Search"
+   },
+   {
+    "t": 1.686,
+    "type": "click",
+    "x": 136,
+    "y": 323,
+    "label": "Open Smart Search"
+   },
+   {
+    "t": 3.141,
+    "type": "move",
+    "x": 1017,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 4.444,
+    "type": "click",
+    "x": 1017,
+    "y": 108,
+    "label": "Maximize window"
+   },
+   {
+    "t": 5.237,
+    "type": "nav",
+    "x": 1017,
+    "y": 108,
+    "label": "Smart Search (maximized)"
+   },
+   {
+    "t": 5.271,
+    "type": "move",
+    "x": 704,
+    "y": 109,
+    "label": "Search box"
+   },
+   {
+    "t": 6.089,
+    "type": "click",
+    "x": 704,
+    "y": 109,
+    "label": "Search box"
+   },
+   {
+    "t": 6.424,
+    "type": "type-start",
+    "x": 704,
+    "y": 109,
+    "label": "Query: bee on a flower"
+   },
+   {
+    "t": 9.083,
+    "type": "type-end",
+    "x": 704,
+    "y": 109,
+    "label": "Query: bee on a flower"
+   },
+   {
+    "t": 9.099,
+    "type": "wait-start",
+    "x": 704,
+    "y": 109,
+    "label": "Semantic search"
+   },
+   {
+    "t": 25.005,
+    "type": "wait-end",
+    "x": 704,
+    "y": 109,
+    "label": "Semantic search"
+   },
+   {
+    "t": 25.937,
+    "type": "move",
+    "x": 1077,
+    "y": 227,
+    "label": "Match score"
+   },
+   {
+    "t": 27.413,
+    "type": "move",
+    "x": 522,
+    "y": 297,
+    "label": "Why it matched"
+   },
+   {
+    "t": 29.505,
+    "type": "move",
+    "x": 593,
+    "y": 273,
+    "label": "Jump to matching moment"
+   },
+   {
+    "t": 30.297,
+    "type": "click",
+    "x": 593,
+    "y": 273,
+    "label": "Jump to matching moment"
+   },
+   {
+    "t": 30.66,
+    "type": "nav",
+    "x": 593,
+    "y": 273,
+    "label": "Video opens at the match"
+   },
+   {
+    "t": 31.923,
+    "type": "move",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 32.948,
+    "type": "click",
+    "x": 1029,
+    "y": 140,
+    "label": "Maximize window"
+   },
+   {
+    "t": 37.311,
+    "type": "move",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 38.5,
+    "type": "click",
+    "x": 1419,
+    "y": 52,
+    "label": "Close player"
+   },
+   {
+    "t": 39.712,
+    "type": "move",
+    "x": 684,
+    "y": 109,
+    "label": "Search box"
+   },
+   {
+    "t": 40.755,
+    "type": "click",
+    "x": 684,
+    "y": 109,
+    "label": "Search box"
+   },
+   {
+    "t": 41.099,
+    "type": "type-start",
+    "x": 684,
+    "y": 109,
+    "label": "Query: speech in audio"
+   },
+   {
+    "t": 43.823,
+    "type": "type-end",
+    "x": 684,
+    "y": 109,
+    "label": "Query: speech in audio"
+   },
+   {
+    "t": 43.83,
+    "type": "wait-start",
+    "x": 684,
+    "y": 109,
+    "label": "Semantic search"
+   },
+   {
+    "t": 45.422,
+    "type": "wait-end",
+    "x": 684,
+    "y": 109,
+    "label": "Semantic search"
+   },
+   {
+    "t": 46.277,
+    "type": "move",
+    "x": 756,
+    "y": 267,
+    "label": "Audio match"
+   }
+  ],
+  "size": 6197995
+ },
+ "cv-upload": {
+  "src": "c2/cv-upload.mp4",
+  "duration": 14.733333,
+  "events": [
+   {
+    "t": 0.592,
+    "type": "move",
+    "x": 1251,
+    "y": 99,
+    "label": "Upload"
+   },
+   {
+    "t": 1.301,
+    "type": "click",
+    "x": 1251,
+    "y": 99,
+    "label": "Upload"
+   },
+   {
+    "t": 1.737,
+    "type": "nav",
+    "x": 1251,
+    "y": 99,
+    "label": "Review upload dialog"
+   },
+   {
+    "t": 2.692,
+    "type": "move",
+    "x": 689,
+    "y": 412,
+    "label": "File to upload"
+   },
+   {
+    "t": 3.99,
+    "type": "move",
+    "x": 871,
+    "y": 548,
+    "label": "Upload file"
+   },
+   {
+    "t": 4.714,
+    "type": "click",
+    "x": 871,
+    "y": 548,
+    "label": "Upload file"
+   },
+   {
+    "t": 5.028,
+    "type": "wait-start",
+    "x": 871,
+    "y": 548,
+    "label": "Uploading"
+   },
+   {
+    "t": 9.954,
+    "type": "wait-end",
+    "x": 871,
+    "y": 548,
+    "label": "Upload complete"
+   },
+   {
+    "t": 12.025,
+    "type": "move",
+    "x": 685,
+    "y": 243,
+    "label": "Uploaded image"
+   }
+  ],
+  "size": 1030069
+ },
+ "pp-alerts": {
+  "src": "c2/pp-alerts.mp4",
+  "duration": 18.2,
+  "events": [
+   {
+    "t": 0.661,
+    "type": "nav",
+    "x": 800,
+    "y": 400,
+    "label": "Observability alerts"
+   },
+   {
+    "t": 0.661,
+    "type": "move",
+    "x": 600,
+    "y": 164,
+    "label": "IP alerts"
+   },
+   {
+    "t": 2.011,
+    "type": "move",
+    "x": 472,
+    "y": 79,
+    "label": "Domains tab"
+   },
+   {
+    "t": 2.811,
+    "type": "click",
+    "x": 472,
+    "y": 79,
+    "label": "Domains tab"
+   },
+   {
+    "t": 4.765,
+    "type": "move",
+    "x": 584,
+    "y": 79,
+    "label": "Anomalies tab"
+   },
+   {
+    "t": 5.522,
+    "type": "click",
+    "x": 584,
+    "y": 79,
+    "label": "Anomalies tab"
+   },
+   {
+    "t": 7.516,
+    "type": "move",
+    "x": 700,
+    "y": 79,
+    "label": "Vulnerabilities tab"
+   },
+   {
+    "t": 8.257,
+    "type": "click",
+    "x": 700,
+    "y": 79,
+    "label": "Vulnerabilities tab"
+   },
+   {
+    "t": 10.234,
+    "type": "move",
+    "x": 360,
+    "y": 79,
+    "label": "IPs tab"
+   },
+   {
+    "t": 11.034,
+    "type": "click",
+    "x": 360,
+    "y": 79,
+    "label": "IPs tab"
+   },
+   {
+    "t": 12.998,
+    "type": "move",
+    "x": 1206,
+    "y": 126,
+    "label": "Priority filter"
+   },
+   {
+    "t": 14.127,
+    "type": "click",
+    "x": 1206,
+    "y": 126,
+    "label": "Priority filter"
+   }
+  ],
+  "size": 825022
+ },
+ "pp-chat": {
+  "src": "c2/pp-chat.mp4",
+  "duration": 43.066667,
+  "events": [
+   {
+    "t": 0.843,
+    "type": "move",
+    "x": 880,
+    "y": 462,
+    "label": "Open model picker"
+   },
+   {
+    "t": 1.62,
+    "type": "click",
+    "x": 880,
+    "y": 462,
+    "label": "Open model picker"
+   },
+   {
+    "t": 2.46,
+    "type": "type-start",
+    "x": 880,
+    "y": 462,
+    "label": "Search models"
+   },
+   {
+    "t": 2.972,
+    "type": "type-end",
+    "x": 880,
+    "y": 462,
+    "label": "Search models"
+   },
+   {
+    "t": 3.487,
+    "type": "move",
+    "x": 768,
+    "y": 177,
+    "label": "Choose Azure ChatGPT 4o"
+   },
+   {
+    "t": 4.312,
+    "type": "click",
+    "x": 768,
+    "y": 177,
+    "label": "Choose Azure ChatGPT 4o"
+   },
+   {
+    "t": 4.689,
+    "type": "move",
+    "x": 758,
+    "y": 417,
+    "label": "Focus prompt box"
+   },
+   {
+    "t": 5.445,
+    "type": "click",
+    "x": 758,
+    "y": 417,
+    "label": "Focus prompt box"
+   },
+   {
+    "t": 5.754,
+    "type": "type-start",
+    "x": 758,
+    "y": 417,
+    "label": "Type prompt"
+   },
+   {
+    "t": 13.686,
+    "type": "type-end",
+    "x": 758,
+    "y": 417,
+    "label": "Type prompt"
+   },
+   {
+    "t": 14.089,
+    "type": "click",
+    "x": 758,
+    "y": 417,
+    "label": "Send (Enter)"
+   },
+   {
+    "t": 14.118,
+    "type": "stream-start",
+    "x": 758,
+    "y": 417,
+    "label": "Request sent"
+   },
+   {
+    "t": 14.118,
+    "type": "wait-start",
+    "x": 758,
+    "y": 417,
+    "label": "Waiting for first token"
+   },
+   {
+    "t": 23.07,
+    "type": "wait-end",
+    "x": 840,
+    "y": 420,
+    "label": "Waiting for answer"
+   },
+   {
+    "t": 23.12,
+    "type": "first-token",
+    "x": 840,
+    "y": 420,
+    "label": "Answer appears (PP renders the full reply at once)"
+   },
+   {
+    "t": 23.17,
+    "type": "stream-end",
+    "x": 758,
+    "y": 417,
+    "label": "Answer complete"
+   },
+   {
+    "t": 24.673,
+    "type": "move",
+    "x": 840,
+    "y": 420,
+    "label": "Move over answer"
+   },
+   {
+    "t": 25.186,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": "Scroll through long answer"
+   },
+   {
+    "t": 27.546,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 29.844,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 32.216,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 34.563,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 36.943,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": ""
+   },
+   {
+    "t": 39.212,
+    "type": "scroll",
+    "x": 840,
+    "y": 420,
+    "label": "Scroll to end"
+   }
+  ],
+  "size": 9125902
+ },
+ "pp-tour": {
+  "src": "c2/pp-tour.mp4",
+  "duration": 40.466667,
+  "events": [
+   {
+    "t": 0.655,
+    "type": "nav",
+    "x": 860,
+    "y": 420,
+    "label": "Account overview"
+   },
+   {
+    "t": 0.655,
+    "type": "move",
+    "x": 700,
+    "y": 300,
+    "label": "Usage overview"
+   },
+   {
+    "t": 2.122,
+    "type": "move",
+    "x": 178,
+    "y": 166,
+    "label": "Expand IAM"
+   },
+   {
+    "t": 3.059,
+    "type": "click",
+    "x": 178,
+    "y": 166,
+    "label": "Expand IAM"
+   },
+   {
+    "t": 3.42,
+    "type": "move",
+    "x": 198,
+    "y": 204,
+    "label": "IAM users"
+   },
+   {
+    "t": 4.173,
+    "type": "click",
+    "x": 198,
+    "y": 204,
+    "label": "IAM users"
+   },
+   {
+    "t": 4.494,
+    "type": "nav",
+    "x": 198,
+    "y": 204,
+    "label": "Users"
+   },
+   {
+    "t": 7.343,
+    "type": "move",
+    "x": 615,
+    "y": 125,
+    "label": "Manage roles"
+   },
+   {
+    "t": 8.268,
+    "type": "click",
+    "x": 615,
+    "y": 125,
+    "label": "Manage roles"
+   },
+   {
+    "t": 8.6,
+    "type": "nav",
+    "x": 615,
+    "y": 125,
+    "label": "Roles (RBAC)"
+   },
+   {
+    "t": 11.103,
+    "type": "move",
+    "x": 500,
+    "y": 221,
+    "label": "Default roles"
+   },
+   {
+    "t": 12.085,
+    "type": "move",
+    "x": 500,
+    "y": 532,
+    "label": "Custom roles"
+   },
+   {
+    "t": 13.088,
+    "type": "move",
+    "x": 642,
+    "y": 222,
+    "label": "Role: Backup Manager"
+   },
+   {
+    "t": 14.257,
+    "type": "move",
+    "x": 642,
+    "y": 310,
+    "label": "Role: IAM Manager"
+   },
+   {
+    "t": 15.338,
+    "type": "move",
+    "x": 642,
+    "y": 354,
+    "label": "Role: Manager"
+   },
+   {
+    "t": 16.421,
+    "type": "move",
+    "x": 642,
+    "y": 532,
+    "label": "Role: Backend Development Lead"
+   },
+   {
+    "t": 18.004,
+    "type": "move",
+    "x": 178,
+    "y": 432,
+    "label": "Logs"
+   },
+   {
+    "t": 18.936,
+    "type": "click",
+    "x": 178,
+    "y": 432,
+    "label": "Logs"
+   },
+   {
+    "t": 19.258,
+    "type": "nav",
+    "x": 178,
+    "y": 432,
+    "label": "Audit logs"
+   },
+   {
+    "t": 19.258,
+    "type": "wait-start",
+    "x": 178,
+    "y": 432,
+    "label": "Logs loading"
+   },
+   {
+    "t": 25.022,
+    "type": "wait-end",
+    "x": 178,
+    "y": 432,
+    "label": "Logs loading"
+   },
+   {
+    "t": 25.824,
+    "type": "move",
+    "x": 800,
+    "y": 400,
+    "label": "Log rows"
+   },
+   {
+    "t": 26.675,
+    "type": "scroll",
+    "x": 800,
+    "y": 400,
+    "label": "Scroll logs"
+   },
+   {
+    "t": 28.405,
+    "type": "move",
+    "x": 32,
+    "y": 146,
+    "label": "Agent Studio"
+   },
+   {
+    "t": 29.768,
+    "type": "click",
+    "x": 32,
+    "y": 146,
+    "label": "Agent Studio"
+   },
+   {
+    "t": 30.106,
+    "type": "nav",
+    "x": 32,
+    "y": 146,
+    "label": "Agent Studio marketplace"
+   },
+   {
+    "t": 33.608,
+    "type": "move",
+    "x": 620,
+    "y": 320,
+    "label": "Agent cards"
+   },
+   {
+    "t": 35.275,
+    "type": "move",
+    "x": 1000,
+    "y": 320,
+    "label": "Agent cards"
+   },
+   {
+    "t": 36.596,
+    "type": "move",
+    "x": 800,
+    "y": 560,
+    "label": "Agent cards"
+   }
+  ],
+  "size": 6183529
+ },
+ "ss-audit": {
+  "src": "c2/ss-audit.mp4",
+  "duration": 16.233008,
+  "events": [
+   {
+    "t": 0.756,
+    "type": "move",
+    "x": 128,
+    "y": 771,
+    "label": "Audit log"
+   },
+   {
+    "t": 1.794,
+    "type": "click",
+    "x": 128,
+    "y": 771,
+    "label": "Audit log"
+   },
+   {
+    "t": 3.945,
+    "type": "nav",
+    "x": 128,
+    "y": 771,
+    "label": "Audit log"
+   },
+   {
+    "t": 3.945,
+    "type": "move",
+    "x": 700,
+    "y": 260,
+    "label": "Latest audit entries"
+   },
+   {
+    "t": 5.782,
+    "type": "move",
+    "x": 700,
+    "y": 330,
+    "label": "User created / sale created"
+   },
+   {
+    "t": 7.905,
+    "type": "move",
+    "x": 848,
+    "y": 256,
+    "label": "Open audit entry"
+   },
+   {
+    "t": 8.714,
+    "type": "click",
+    "x": 848,
+    "y": 256,
+    "label": "Open audit entry"
+   },
+   {
+    "t": 12.163,
+    "type": "scroll",
+    "x": 848,
+    "y": 256,
+    "label": "Scroll audit log"
+   }
+  ],
+  "size": 2715919
+ },
+ "ss-login-dashboard": {
+  "src": "c2/ss-login-dashboard.mp4",
+  "duration": 27.666667,
+  "events": [
+   {
+    "t": 0.879,
+    "type": "nav",
+    "x": 720,
+    "y": 500,
+    "label": "Public storefront"
+   },
+   {
+    "t": 0.879,
+    "type": "move",
+    "x": 600,
+    "y": 380,
+    "label": "Storefront"
+   },
+   {
+    "t": 2.158,
+    "type": "move",
+    "x": 1312,
+    "y": 28,
+    "label": "Sign in"
+   },
+   {
+    "t": 3.373,
+    "type": "click",
+    "x": 1312,
+    "y": 28,
+    "label": "Sign in"
+   },
+   {
+    "t": 4.601,
+    "type": "nav",
+    "x": 1312,
+    "y": 28,
+    "label": "Login page"
+   },
+   {
+    "t": 4.666,
+    "type": "move",
+    "x": 360,
+    "y": 469,
+    "label": "Email field"
+   },
+   {
+    "t": 5.87,
+    "type": "click",
+    "x": 360,
+    "y": 469,
+    "label": "Email field"
+   },
+   {
+    "t": 6.183,
+    "type": "type-start",
+    "x": 360,
+    "y": 469,
+    "label": "Type admin email"
+   },
+   {
+    "t": 7.764,
+    "type": "type-end",
+    "x": 360,
+    "y": 469,
+    "label": "Type admin email"
+   },
+   {
+    "t": 7.784,
+    "type": "move",
+    "x": 360,
+    "y": 544,
+    "label": "Password field"
+   },
+   {
+    "t": 8.482,
+    "type": "click",
+    "x": 360,
+    "y": 544,
+    "label": "Password field"
+   },
+   {
+    "t": 8.79,
+    "type": "type-start",
+    "x": 360,
+    "y": 544,
+    "label": "Type password"
+   },
+   {
+    "t": 9.761,
+    "type": "type-end",
+    "x": 360,
+    "y": 544,
+    "label": "Type password"
+   },
+   {
+    "t": 9.785,
+    "type": "move",
+    "x": 360,
+    "y": 592,
+    "label": "Sign in"
+   },
+   {
+    "t": 10.568,
+    "type": "click",
+    "x": 360,
+    "y": 592,
+    "label": "Sign in"
+   },
+   {
+    "t": 10.896,
+    "type": "wait-start",
+    "x": 360,
+    "y": 592,
+    "label": "Signing in"
+   },
+   {
+    "t": 12.794,
+    "type": "wait-end",
+    "x": 360,
+    "y": 592,
+    "label": "Signing in"
+   },
+   {
+    "t": 12.794,
+    "type": "nav",
+    "x": 360,
+    "y": 592,
+    "label": "Admin dashboard"
+   },
+   {
+    "t": 12.794,
+    "type": "move",
+    "x": 470,
+    "y": 200,
+    "label": "Revenue KPI"
+   },
+   {
+    "t": 14.249,
+    "type": "move",
+    "x": 800,
+    "y": 200,
+    "label": "Profit KPI"
+   },
+   {
+    "t": 15.55,
+    "type": "move",
+    "x": 1150,
+    "y": 200,
+    "label": "KPIs"
+   },
+   {
+    "t": 16.834,
+    "type": "move",
+    "x": 700,
+    "y": 520,
+    "label": "Sales chart"
+   },
+   {
+    "t": 17.624,
+    "type": "move",
+    "x": 560,
+    "y": 520,
+    "label": ""
+   },
+   {
+    "t": 18.611,
+    "type": "move",
+    "x": 680,
+    "y": 520,
+    "label": ""
+   },
+   {
+    "t": 19.54,
+    "type": "move",
+    "x": 800,
+    "y": 520,
+    "label": ""
+   },
+   {
+    "t": 20.595,
+    "type": "move",
+    "x": 920,
+    "y": 520,
+    "label": ""
+   },
+   {
+    "t": 21.492,
+    "type": "scroll",
+    "x": 920,
+    "y": 520,
+    "label": "Scroll dashboard"
+   },
+   {
+    "t": 23.789,
+    "type": "move",
+    "x": 1100,
+    "y": 500,
+    "label": "Low stock and recent sales"
+   }
+  ],
+  "size": 3219110
+ },
+ "ss-rbac": {
+  "src": "c2/ss-rbac.mp4",
+  "duration": 34.366016,
+  "events": [
+   {
+    "t": 0.757,
+    "type": "nav",
+    "x": 720,
+    "y": 450,
+    "label": "Users & roles"
+   },
+   {
+    "t": 0.866,
+    "type": "move",
+    "x": 1367,
+    "y": 94,
+    "label": "New user"
+   },
+   {
+    "t": 1.868,
+    "type": "click",
+    "x": 1367,
+    "y": 94,
+    "label": "New user"
+   },
+   {
+    "t": 3.09,
+    "type": "move",
+    "x": 720,
+    "y": 230,
+    "label": "Name"
+   },
+   {
+    "t": 4.041,
+    "type": "click",
+    "x": 720,
+    "y": 230,
+    "label": "Name"
+   },
+   {
+    "t": 4.36,
+    "type": "type-start",
+    "x": 720,
+    "y": 230,
+    "label": "Type name"
+   },
+   {
+    "t": 5.175,
+    "type": "type-end",
+    "x": 720,
+    "y": 230,
+    "label": "Type name"
+   },
+   {
+    "t": 5.188,
+    "type": "move",
+    "x": 720,
+    "y": 305,
+    "label": "Email"
+   },
+   {
+    "t": 5.895,
+    "type": "click",
+    "x": 720,
+    "y": 305,
+    "label": "Email"
+   },
+   {
+    "t": 6.203,
+    "type": "type-start",
+    "x": 720,
+    "y": 305,
+    "label": "Type email"
+   },
+   {
+    "t": 7.769,
+    "type": "type-end",
+    "x": 720,
+    "y": 305,
+    "label": "Type email"
+   },
+   {
+    "t": 7.79,
+    "type": "move",
+    "x": 720,
+    "y": 456,
+    "label": "Password"
+   },
+   {
+    "t": 8.516,
+    "type": "click",
+    "x": 720,
+    "y": 456,
+    "label": "Password"
+   },
+   {
+    "t": 8.834,
+    "type": "type-start",
+    "x": 720,
+    "y": 456,
+    "label": "Type password"
+   },
+   {
+    "t": 9.646,
+    "type": "type-end",
+    "x": 720,
+    "y": 456,
+    "label": "Type password"
+   },
+   {
+    "t": 9.672,
+    "type": "move",
+    "x": 720,
+    "y": 531,
+    "label": "Role picker"
+   },
+   {
+    "t": 10.384,
+    "type": "click",
+    "x": 720,
+    "y": 531,
+    "label": "Role picker"
+   },
+   {
+    "t": 11.277,
+    "type": "move",
+    "x": 723,
+    "y": 615,
+    "label": "Choose Staff role"
+   },
+   {
+    "t": 12.004,
+    "type": "click",
+    "x": 723,
+    "y": 615,
+    "label": "Choose Staff role"
+   },
+   {
+    "t": 12.873,
+    "type": "move",
+    "x": 720,
+    "y": 606,
+    "label": "Branch picker"
+   },
+   {
+    "t": 13.622,
+    "type": "click",
+    "x": 720,
+    "y": 606,
+    "label": "Branch picker"
+   },
+   {
+    "t": 14.543,
+    "type": "move",
+    "x": 723,
+    "y": 606,
+    "label": "Choose branch"
+   },
+   {
+    "t": 15.303,
+    "type": "click",
+    "x": 723,
+    "y": 606,
+    "label": "Choose branch"
+   },
+   {
+    "t": 16.055,
+    "type": "move",
+    "x": 879,
+    "y": 777,
+    "label": "Create user"
+   },
+   {
+    "t": 16.808,
+    "type": "click",
+    "x": 879,
+    "y": 777,
+    "label": "Create user"
+   },
+   {
+    "t": 17.154,
+    "type": "wait-start",
+    "x": 879,
+    "y": 777,
+    "label": "Creating user"
+   },
+   {
+    "t": 18.156,
+    "type": "wait-end",
+    "x": 879,
+    "y": 777,
+    "label": "Creating user"
+   },
+   {
+    "t": 18.211,
+    "type": "move",
+    "x": 411,
+    "y": 489,
+    "label": "New Staff user"
+   },
+   {
+    "t": 19.912,
+    "type": "move",
+    "x": 407,
+    "y": 164,
+    "label": "Roles & permissions"
+   },
+   {
+    "t": 20.687,
+    "type": "click",
+    "x": 407,
+    "y": 164,
+    "label": "Roles & permissions"
+   },
+   {
+    "t": 22.025,
+    "type": "nav",
+    "x": 407,
+    "y": 164,
+    "label": "Permission matrix"
+   },
+   {
+    "t": 22.025,
+    "type": "move",
+    "x": 800,
+    "y": 450,
+    "label": "Admin permissions"
+   },
+   {
+    "t": 22.686,
+    "type": "scroll",
+    "x": 800,
+    "y": 450,
+    "label": "Scroll role permissions"
+   },
+   {
+    "t": 24.492,
+    "type": "scroll",
+    "x": 800,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 26.296,
+    "type": "scroll",
+    "x": 800,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 28.389,
+    "type": "scroll",
+    "x": 800,
+    "y": 450,
+    "label": ""
+   },
+   {
+    "t": 30.574,
+    "type": "scroll",
+    "x": 800,
+    "y": 450,
+    "label": ""
+   }
+  ],
+  "size": 8327990
+ },
+ "ss-reports": {
+  "src": "c2/ss-reports.mp4",
+  "duration": 19.933333,
+  "events": [
+   {
+    "t": 0.743,
+    "type": "nav",
+    "x": 720,
+    "y": 450,
+    "label": "Reports"
+   },
+   {
+    "t": 0.819,
+    "type": "move",
+    "x": 494,
+    "y": 169,
+    "label": "Profit & loss report"
+   },
+   {
+    "t": 1.629,
+    "type": "click",
+    "x": 494,
+    "y": 169,
+    "label": "Profit & loss report"
+   },
+   {
+    "t": 3.974,
+    "type": "nav",
+    "x": 494,
+    "y": 169,
+    "label": "Profit & loss"
+   },
+   {
+    "t": 3.974,
+    "type": "move",
+    "x": 700,
+    "y": 250,
+    "label": "Revenue / COGS / profit"
+   },
+   {
+    "t": 5.457,
+    "type": "move",
+    "x": 1284,
+    "y": 94,
+    "label": "Date range"
+   },
+   {
+    "t": 6.504,
+    "type": "click",
+    "x": 1284,
+    "y": 94,
+    "label": "Date range"
+   },
+   {
+    "t": 7.618,
+    "type": "move",
+    "x": 1017,
+    "y": 262,
+    "label": "This quarter"
+   },
+   {
+    "t": 8.506,
+    "type": "click",
+    "x": 1017,
+    "y": 262,
+    "label": "This quarter"
+   },
+   {
+    "t": 11.638,
+    "type": "nav",
+    "x": 1017,
+    "y": 262,
+    "label": "Profit & loss — this quarter"
+   },
+   {
+    "t": 11.638,
+    "type": "move",
+    "x": 800,
+    "y": 560,
+    "label": "Trend chart"
+   },
+   {
+    "t": 12.271,
+    "type": "move",
+    "x": 600,
+    "y": 560,
+    "label": ""
+   },
+   {
+    "t": 13.09,
+    "type": "move",
+    "x": 760,
+    "y": 560,
+    "label": ""
+   },
+   {
+    "t": 13.875,
+    "type": "move",
+    "x": 920,
+    "y": 560,
+    "label": ""
+   },
+   {
+    "t": 14.756,
+    "type": "move",
+    "x": 1080,
+    "y": 560,
+    "label": ""
+   },
+   {
+    "t": 15.608,
+    "type": "scroll",
+    "x": 1080,
+    "y": 560,
+    "label": "Scroll report"
+   }
+  ],
+  "size": 2918575
+ },
+ "ss-sale": {
+  "src": "c2/ss-sale.mp4",
+  "duration": 45.2,
+  "events": [
+   {
+    "t": 0.763,
+    "type": "nav",
+    "x": 720,
+    "y": 400,
+    "label": "Sales list"
+   },
+   {
+    "t": 0.852,
+    "type": "move",
+    "x": 1367,
+    "y": 94,
+    "label": "New sale"
+   },
+   {
+    "t": 2.048,
+    "type": "click",
+    "x": 1367,
+    "y": 94,
+    "label": "New sale"
+   },
+   {
+    "t": 3.872,
+    "type": "nav",
+    "x": 1367,
+    "y": 94,
+    "label": "New sale form"
+   },
+   {
+    "t": 3.929,
+    "type": "move",
+    "x": 389,
+    "y": 247,
+    "label": "Customer picker"
+   },
+   {
+    "t": 5.165,
+    "type": "click",
+    "x": 389,
+    "y": 247,
+    "label": "Customer picker"
+   },
+   {
+    "t": 5.926,
+    "type": "type-start",
+    "x": 389,
+    "y": 247,
+    "label": "Search customer"
+   },
+   {
+    "t": 6.515,
+    "type": "type-end",
+    "x": 389,
+    "y": 247,
+    "label": "Search customer"
+   },
+   {
+    "t": 7.269,
+    "type": "move",
+    "x": 520,
+    "y": 368,
+    "label": "Choose Bilal Ahmed"
+   },
+   {
+    "t": 8.024,
+    "type": "click",
+    "x": 520,
+    "y": 368,
+    "label": "Choose Bilal Ahmed"
+   },
+   {
+    "t": 8.904,
+    "type": "move",
+    "x": 472,
+    "y": 472,
+    "label": "Product search"
+   },
+   {
+    "t": 9.68,
+    "type": "click",
+    "x": 472,
+    "y": 472,
+    "label": "Product search"
+   },
+   {
+    "t": 10.45,
+    "type": "type-start",
+    "x": 472,
+    "y": 472,
+    "label": "Search product"
+   },
+   {
+    "t": 11.858,
+    "type": "type-end",
+    "x": 472,
+    "y": 472,
+    "label": "Search product"
+   },
+   {
+    "t": 12.814,
+    "type": "move",
+    "x": 552,
+    "y": 566,
+    "label": "Add headphones"
+   },
+   {
+    "t": 13.635,
+    "type": "click",
+    "x": 552,
+    "y": 566,
+    "label": "Add headphones"
+   },
+   {
+    "t": 14.721,
+    "type": "move",
+    "x": 472,
+    "y": 472,
+    "label": "Product search"
+   },
+   {
+    "t": 15.527,
+    "type": "click",
+    "x": 472,
+    "y": 472,
+    "label": "Product search"
+   },
+   {
+    "t": 16.281,
+    "type": "type-start",
+    "x": 472,
+    "y": 472,
+    "label": "Search product"
+   },
+   {
+    "t": 16.686,
+    "type": "type-end",
+    "x": 472,
+    "y": 472,
+    "label": "Search product"
+   },
+   {
+    "t": 17.615,
+    "type": "move",
+    "x": 552,
+    "y": 566,
+    "label": "Add charger"
+   },
+   {
+    "t": 18.307,
+    "type": "click",
+    "x": 552,
+    "y": 566,
+    "label": "Add charger"
+   },
+   {
+    "t": 19.402,
+    "type": "move",
+    "x": 621,
+    "y": 566,
+    "label": "Quantity"
+   },
+   {
+    "t": 20.12,
+    "type": "click",
+    "x": 621,
+    "y": 566,
+    "label": "Quantity"
+   },
+   {
+    "t": 20.5,
+    "type": "type-start",
+    "x": 621,
+    "y": 566,
+    "label": "Quantity 2"
+   },
+   {
+    "t": 20.656,
+    "type": "type-end",
+    "x": 621,
+    "y": 566,
+    "label": "Quantity 2"
+   },
+   {
+    "t": 21.157,
+    "type": "move",
+    "x": 1230,
+    "y": 400,
+    "label": "Summary totals"
+   },
+   {
+    "t": 22.754,
+    "type": "move",
+    "x": 1096,
+    "y": 609,
+    "label": "Pay in full"
+   },
+   {
+    "t": 23.469,
+    "type": "click",
+    "x": 1096,
+    "y": 609,
+    "label": "Pay in full"
+   },
+   {
+    "t": 24.57,
+    "type": "move",
+    "x": 1360,
+    "y": 94,
+    "label": "Record sale"
+   },
+   {
+    "t": 25.517,
+    "type": "click",
+    "x": 1360,
+    "y": 94,
+    "label": "Record sale"
+   },
+   {
+    "t": 25.854,
+    "type": "wait-start",
+    "x": 1360,
+    "y": 94,
+    "label": "Saving sale"
+   },
+   {
+    "t": 27.44,
+    "type": "wait-end",
+    "x": 1360,
+    "y": 94,
+    "label": "Saving sale"
+   },
+   {
+    "t": 27.44,
+    "type": "nav",
+    "x": 1360,
+    "y": 94,
+    "label": "Sale detail / invoice"
+   },
+   {
+    "t": 27.44,
+    "type": "move",
+    "x": 700,
+    "y": 350,
+    "label": "Sale detail"
+   },
+   {
+    "t": 29.523,
+    "type": "move",
+    "x": 128,
+    "y": 633,
+    "label": "Sales"
+   },
+   {
+    "t": 30.609,
+    "type": "click",
+    "x": 128,
+    "y": 633,
+    "label": "Sales"
+   },
+   {
+    "t": 32.772,
+    "type": "nav",
+    "x": 128,
+    "y": 633,
+    "label": "Sales list with new sale"
+   },
+   {
+    "t": 32.772,
+    "type": "move",
+    "x": 700,
+    "y": 268,
+    "label": "New sale row"
+   },
+   {
+    "t": 35.022,
+    "type": "move",
+    "x": 128,
+    "y": 377,
+    "label": "Stock"
+   },
+   {
+    "t": 36.173,
+    "type": "click",
+    "x": 128,
+    "y": 377,
+    "label": "Stock"
+   },
+   {
+    "t": 38.329,
+    "type": "nav",
+    "x": 128,
+    "y": 377,
+    "label": "Stock levels"
+   },
+   {
+    "t": 38.366,
+    "type": "move",
+    "x": 660,
+    "y": 266,
+    "label": "Search stock"
+   },
+   {
+    "t": 39.425,
+    "type": "click",
+    "x": 660,
+    "y": 266,
+    "label": "Search stock"
+   },
+   {
+    "t": 39.738,
+    "type": "type-start",
+    "x": 660,
+    "y": 266,
+    "label": "Search stock"
+   },
+   {
+    "t": 41.144,
+    "type": "type-end",
+    "x": 660,
+    "y": 266,
+    "label": "Search stock"
+   },
+   {
+    "t": 42.645,
+    "type": "move",
+    "x": 800,
+    "y": 300,
+    "label": "Stock after sale"
+   }
+  ],
+  "size": 4726659
+ }
+}

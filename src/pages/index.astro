@@ -1,0 +1,173 @@
+---
+import Base from "../layouts/Base.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import ShowReel from "../components/ShowReel.astro";
+import { site, experience, skills, strengths } from "../data/site";
+import { projects } from "../data/projects";
+
+const title = `${site.name} — Senior Full Stack Engineer (MERN, Next.js, SaaS)`;
+const origin = Astro.site!.origin;
+
+const jsonLd = [
+  {
+    "@type": "ProfilePage",
+    "@id": `${origin}/#profile`,
+    url: origin,
+    name: title,
+    mainEntity: { "@id": `${origin}/#person` },
+    isPartOf: { "@id": `${origin}/#website` },
+  },
+  {
+    "@type": "VideoObject",
+    "@id": `${origin}/#reel`,
+    name: `${site.name} — product reel`,
+    description:
+      "A 2 minute 50 second reel of Prompt Privacy, CloudVault (upload, Smart Search, streamed AI chat, analytics and remote browser isolation over WebRTC) and StockSync, recorded from the live apps.",
+    thumbnailUrl: `${origin}/og.png`,
+    contentUrl: `${origin}/video/reel.mp4`,
+    uploadDate: "2026-12-20",
+    duration: "PT2M50S",
+  },
+  {
+    "@type": "ItemList",
+    name: "Selected projects",
+    itemListElement: projects.map((project, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: `${origin}/projects/${project.slug}`,
+      name: project.name,
+    })),
+  },
+];
+---
+
+<Base title={title} description={site.description} jsonLd={jsonLd}>
+  <section class="container-page pt-20 pb-16 sm:pt-28" aria-labelledby="hero-title" data-reveal-group>
+    <p data-reveal-item class="flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-slate-300">
+      <span class="pulse-dot" aria-hidden="true"></span> Open to senior full stack roles &amp; contracts
+    </p>
+    <p data-reveal-item class="eyebrow mt-6">Senior Full Stack Engineer · MERN · 3.5 years</p>
+    <h1 id="hero-title" data-reveal-item class="mt-4 max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-white sm:text-5xl">
+      I build fast, observable SaaS products on the <span class="text-gradient">MERN</span> stack.
+    </h1>
+    <p data-reveal-item class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+      I'm {site.name} — 2 years as a senior engineer at Spark AI and 1.5 years freelancing. I care about the
+      parts users never see: queues that keep requests fast, caches that keep databases quiet, traces that explain
+      every slow request, and pipelines that make shipping boring. I work AI-first with Claude Code, and I own every
+      line it helps me write.
+    </p>
+    <div data-reveal-item class="mt-8 flex flex-wrap gap-3">
+      <a href="#work" class="rounded-md bg-accent px-4 py-2.5 font-medium text-ink shadow-[0_0_30px_-6px] shadow-accent/60 transition hover:-translate-y-0.5 hover:shadow-accent">See my work</a>
+      <a href="#contact" class="rounded-md border border-white/15 bg-white/[0.04] px-4 py-2.5 font-medium text-white transition hover:border-accent/60">
+        Get in touch
+      </a>
+    </div>
+    <div data-reveal-item class="mt-12">
+      <ShowReel />
+    </div>
+    <dl class="mt-14 grid max-w-3xl grid-cols-2 gap-4 sm:grid-cols-4">
+      <div data-reveal-item class="glow-card p-4"><dt class="text-xs text-muted">Years on MERN</dt><dd class="mt-1 text-3xl font-semibold text-white">3.5</dd></div>
+      <div data-reveal-item class="glow-card p-4"><dt class="text-xs text-muted">Commits on Prompt Privacy</dt><dd class="mt-1 text-3xl font-semibold text-white">3.6k+</dd></div>
+      <div data-reveal-item class="glow-card p-4"><dt class="text-xs text-muted">BullMQ queues in CloudVault</dt><dd class="mt-1 text-3xl font-semibold text-white">16</dd></div>
+      <div data-reveal-item class="glow-card p-4"><dt class="text-xs text-muted">JavaScript shipped (gzip)</dt><dd class="mt-1 text-3xl font-semibold text-white">~7 KB</dd></div>
+    </dl>
+  </section>
+
+  <section id="work" class="container-page py-16" aria-labelledby="work-title">
+    <div data-reveal>
+    <p class="eyebrow">Selected work</p>
+    <h2 id="work-title" class="mt-2 text-3xl font-semibold text-white">Three products, end to end</h2>
+    <p class="mt-3 max-w-2xl text-muted">
+      A production multi-tenant SaaS I help lead at work, a solo-built cloud platform, and an ERP running in production
+      for a retail client.
+    </p>
+    </div>
+    <div class="mt-10 space-y-10">
+      {projects.map((project, index) => <ProjectCard project={project} eager={index === 0} />)}
+    </div>
+  </section>
+
+  <section id="expertise" class="container-page py-16" aria-labelledby="expertise-title" data-reveal-group>
+    <p class="eyebrow" data-reveal-item>Expertise</p>
+    <h2 id="expertise-title" data-reveal-item class="mt-2 text-3xl font-semibold text-white">How I build</h2>
+    <div class="mt-8 grid gap-5 sm:grid-cols-2">
+      {
+        strengths.map((item) => (
+          <div class="glow-card p-6" data-reveal-item>
+            <h3 class="font-semibold text-white">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{item.text}</p>
+          </div>
+        ))
+      }
+    </div>
+    <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3" data-reveal>
+      {
+        skills.map((group) => (
+          <div>
+            <h3 class="text-sm font-semibold text-white">{group.title}</h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              {group.items.map((item) => (
+                <li class="chip">{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="experience" class="container-page py-16" aria-labelledby="experience-title" data-reveal-group>
+    <p class="eyebrow" data-reveal-item>Experience</p>
+    <h2 id="experience-title" data-reveal-item class="mt-2 text-3xl font-semibold text-white">3.5 years, one stack</h2>
+    <ol class="mt-8 space-y-6 border-l border-accent/30 pl-6">
+      {
+        experience.map((job) => (
+          <li class="relative" data-reveal-item>
+            <span aria-hidden="true" class="absolute top-2 -left-[1.92rem] size-3 rounded-full border-2 border-accent bg-ink shadow-[0_0_12px] shadow-accent/70" />
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-lg font-semibold text-white">
+                {job.role} <span class="text-muted">· {job.company}</span>
+              </h3>
+              <p class="font-mono text-xs text-muted">
+                {job.period} · {job.duration}
+              </p>
+            </div>
+            <p class="mt-2 text-slate-300">{job.summary}</p>
+            <ul class="mt-3 space-y-1.5 text-sm text-muted">
+              {job.points.map((point) => (
+                <li class="flex gap-2">
+                  <span aria-hidden="true" class="text-accent">▹</span>
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section id="contact" class="container-page py-16" aria-labelledby="contact-title">
+    <div data-reveal class="glow-card relative overflow-hidden p-8 sm:p-12">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 size-72 rounded-full bg-[radial-gradient(circle,rgb(94_234_212/0.18),transparent_65%)]"></div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title" class="mt-2 text-3xl font-semibold text-white">Building a SaaS that needs to be fast?</h2>
+      <p class="mt-3 max-w-xl text-muted">
+        I'm open to senior full stack roles and select contract work — especially performance, background processing and
+        observability on Node.js and Next.js.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={`mailto:${site.email}`} class="rounded-md bg-accent px-4 py-2.5 font-medium text-ink transition hover:-translate-y-0.5">{site.email}</a>
+        <a href={site.github} rel="me noopener" target="_blank" class="rounded-md border border-white/15 bg-white/[0.04] px-4 py-2.5 font-medium text-white transition hover:border-accent/60">
+          GitHub
+        </a>
+        <a href={`tel:${site.phone}`} class="rounded-md border border-white/15 bg-white/[0.04] px-4 py-2.5 font-medium text-white transition hover:border-accent/60">
+          {site.phoneDisplay}
+        </a>
+        <a href={site.linkedin} rel="me noopener" target="_blank" class="rounded-md border border-white/15 bg-white/[0.04] px-4 py-2.5 font-medium text-white transition hover:border-accent/60">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>

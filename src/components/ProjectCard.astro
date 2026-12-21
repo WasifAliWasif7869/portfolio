@@ -1,0 +1,79 @@
+---
+import ScreenCarousel from "./ScreenCarousel.astro";
+import type { Project } from "../data/projects";
+
+type Props = { project: Project; eager?: boolean };
+
+const { project, eager = false } = Astro.props;
+const highlights = project.contributions.slice(0, 3);
+---
+
+<article data-reveal class="glow-card overflow-hidden" aria-labelledby={`${project.slug}-title`}>
+  <div class="border-b border-white/10 p-4 sm:p-6">
+    <ScreenCarousel id={`card-${project.slug}`} label={`${project.name} screenshots`} shots={project.screens} eager={eager} />
+  </div>
+  <div class="grid gap-8 p-6 sm:p-8 lg:grid-cols-[1.1fr_1fr]">
+    <div>
+      <p class="eyebrow">{project.kind}</p>
+      <h3 id={`${project.slug}-title`} class="mt-2 text-2xl font-semibold text-white">
+        <a href={`/projects/${project.slug}`} class="hover:text-accent">{project.name}</a>
+      </h3>
+      <p class="mt-1 text-sm text-muted">{project.role}</p>
+      <p class="mt-4 leading-relaxed text-slate-300">{project.tagline}</p>
+
+      <h4 class="mt-6 text-sm font-semibold text-white">Key features</h4>
+      <ul class="mt-2 space-y-1.5 text-sm text-slate-300">
+        {
+          project.features.slice(0, 5).map((feature) => (
+            <li class="flex gap-2">
+              <span aria-hidden="true" class="text-accent">▹</span>
+              <span>{feature}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <div>
+      <dl class="grid grid-cols-2 gap-3">
+        {
+          project.stats.map((stat) => (
+            <div class="rounded-lg border border-white/10 bg-white/[0.03] p-3">
+              <dt class="text-xs text-muted">{stat.label}</dt>
+              <dd class="text-xl font-semibold text-white">{stat.value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+
+      <h4 class="mt-6 text-sm font-semibold text-white">What I did</h4>
+      <ul class="mt-2 space-y-3 text-sm">
+        {
+          highlights.map((item) => (
+            <li>
+              <span class="font-medium text-slate-100">{item.title}.</span>{" "}
+              <span class="text-muted">{item.text}</span>
+            </li>
+          ))
+        }
+      </ul>
+
+      <ul class="mt-6 flex flex-wrap gap-2" aria-label={`${project.name} tech stack`}>
+        {project.stack.flatMap((group) => group.items).slice(0, 12).map((item) => <li class="chip">{item}</li>)}
+      </ul>
+
+      <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+        <a href={`/projects/${project.slug}`} class="inline-flex items-center gap-1 text-accent hover:underline">
+          Read the {project.name} case study <span aria-hidden="true">→</span>
+        </a>
+        {
+          project.repo && (
+            <a href={project.repo} rel="noopener" target="_blank" class="text-slate-300 hover:text-white hover:underline">
+              View source on GitHub<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</article>

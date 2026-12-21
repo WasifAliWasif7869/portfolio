@@ -1,0 +1,94 @@
+---
+import { site } from "../data/site";
+
+const links = [
+  { href: "/#work", label: "Work" },
+  { href: "/#expertise", label: "Expertise" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#contact", label: "Contact" },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-white/[0.07] bg-ink/60 backdrop-blur-xl">
+  <nav aria-label="Primary" class="container-page flex h-16 items-center justify-between">
+    <a href="/" class="font-semibold tracking-tight text-white">
+      {site.name}<span class="text-gradient">.</span>
+    </a>
+    <ul class="flex items-center gap-5 text-sm text-muted">
+      {
+        links.map((link) => (
+          <li class="hidden sm:block">
+            <a href={link.href} class="nav-link" data-section-link={link.href.split("#")[1]}>
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a href="/#contact" class="rounded-md bg-accent px-3 py-1.5 font-medium text-ink shadow-[0_0_20px_-6px] shadow-accent/70 transition hover:-translate-y-0.5">
+          Hire me
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+
+<style>
+  .scroll-progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    transform: scaleX(0);
+    transform-origin: left;
+    background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2), var(--color-accent-3));
+  }
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .scroll-progress {
+        animation: grow linear both;
+        animation-timeline: scroll(root);
+      }
+    }
+  }
+  @keyframes grow {
+    to {
+      transform: scaleX(1);
+    }
+  }
+  [data-section-link][aria-current="true"] {
+    color: white;
+  }
+  [data-section-link][aria-current="true"]::after {
+    transform: scaleX(1);
+  }
+</style>
+
+<script>
+  const links = [...document.querySelectorAll<HTMLAnchorElement>("[data-section-link]")];
+  const sections = links
+    .map((link) => document.getElementById(link.dataset.sectionLink ?? ""))
+    .filter((section): section is HTMLElement => Boolean(section));
+
+  if (sections.length) {
+    const visible = new Map<string, number>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) visible.set(entry.target.id, entry.isIntersecting ? entry.intersectionRect.height : 0);
+        let current = "";
+        let best = 0;
+        for (const [id, ratio] of visible) {
+          if (ratio > best) {
+            best = ratio;
+            current = id;
+          }
+        }
+        for (const link of links) link.setAttribute("aria-current", String(link.dataset.sectionLink === current));
+      },
+      { threshold: Array.from({ length: 21 }, (_, i) => i / 20), rootMargin: "-64px 0px -35% 0px" },
+    );
+    for (const section of sections) observer.observe(section);
+  }
+</script>

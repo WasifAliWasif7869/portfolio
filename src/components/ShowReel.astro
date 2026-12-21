@@ -1,0 +1,357 @@
+---
+import { getImage } from "astro:assets";
+import poster from "../assets/reel/poster.png";
+
+const reelChapters = [
+  { label: "Prompt Privacy", start: 3.5 },
+  { label: "CloudVault", start: 37.4 },
+  { label: "Remote browser · WebRTC", start: 93.6 },
+  { label: "StockSync", start: 119.7 },
+];
+
+const posterImage = await getImage({ src: poster, width: 1920, format: "webp", quality: 85 });
+---
+
+<section class="reel group/reel" aria-label="Product reel" data-reel>
+  <div class="frame overflow-hidden rounded-xl border border-white/10 bg-[#0f1219] shadow-2xl shadow-black/50">
+    <div class="flex items-center gap-3 border-b border-white/10 bg-white/[0.03] px-4 py-2.5">
+      <div class="flex gap-1.5" aria-hidden="true">
+        <span class="size-3 rounded-full bg-[#ff5f57]"></span>
+        <span class="size-3 rounded-full bg-[#febc2e]"></span>
+        <span class="size-3 rounded-full bg-[#28c840]"></span>
+      </div>
+      <p class="min-w-0 flex-1 truncate rounded-md bg-black/30 px-3 py-1 text-center font-mono text-xs text-muted">wasifali.net/reel</p>
+      <span class="hidden rounded-full border border-accent/40 px-2 py-0.5 text-[11px] text-accent sm:inline">2:50 reel</span>
+    </div>
+    <div class="stage relative">
+    <video
+      class="block aspect-[16/10] h-auto w-full cursor-pointer bg-ink"
+      width="1920"
+      height="1200"
+      muted
+      loop
+      playsinline
+      preload="none"
+      poster={posterImage.src}
+      aria-label="2 minute 50 second product reel: Prompt Privacy chat, roles and audit logs; CloudVault upload, Smart Search, streamed AI chat, analytics and remote browser isolation over WebRTC; then StockSync sales, roles, audit log and reports"
+      data-video
+    >
+      <source src="/video/reel.webm" type='video/webm; codecs="av01.0.05M.08"' />
+      <source src="/video/reel.mp4" type="video/mp4" />
+    </video>
+    <button type="button" class="overlay" data-overlay tabindex="-1" aria-hidden="true">
+      <span class="overlay-icon">
+        <svg viewBox="0 0 24 24" class="icon-play"><path d="m8 5 11 7-11 7z"></path></svg>
+      </span>
+    </button>
+    </div>
+  </div>
+
+  <div class="mt-3 flex items-center gap-2 sm:gap-3">
+    <button type="button" class="nav-btn" data-toggle aria-label="Pause product reel" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-pause"><path d="M9 5v14M15 5v14"></path></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-play"><path d="m8 5 11 7-11 7z"></path></svg>
+    </button>
+    <input
+      type="range"
+      class="seek min-w-12 flex-1"
+      min="0"
+      max="1000"
+      step="1"
+      value="0"
+      aria-label="Seek product reel"
+      aria-valuetext="0:00"
+      data-seek
+    />
+    <p class="shrink-0 font-mono text-xs text-muted tabular-nums" aria-hidden="true" data-time>0:00</p>
+    <div class="hidden items-center gap-1.5 md:flex" role="group" aria-label="Jump to a product">
+      {
+        reelChapters.map((chapter, index) => (
+          <button type="button" class="chapter" data-chapter={index} data-start={chapter.start} aria-current="false">
+            {chapter.label}
+          </button>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .frame {
+    transition:
+      border-color 0.3s,
+      box-shadow 0.3s;
+  }
+  .reel:hover .frame,
+  .reel:focus-within .frame {
+    border-color: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    box-shadow: 0 25px 60px -20px color-mix(in oklab, var(--color-accent) 25%, transparent);
+  }
+  .nav-btn {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    border-radius: 9999px;
+    border: 1px solid var(--color-line);
+    color: white;
+    background: rgb(255 255 255 / 0.03);
+    transition:
+      border-color 0.2s,
+      background 0.2s;
+  }
+  .nav-btn:hover {
+    border-color: var(--color-accent);
+    background: color-mix(in oklab, var(--color-accent) 12%, transparent);
+  }
+  .nav-btn svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .icon-play,
+  [aria-pressed="true"] .icon-pause {
+    display: none;
+  }
+  [aria-pressed="true"] .icon-play {
+    display: block;
+  }
+  .overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+  }
+  .overlay-icon {
+    display: grid;
+    place-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 9999px;
+    color: white;
+    background: rgb(10 15 28 / 0.55);
+    border: 1px solid color-mix(in oklab, var(--color-accent) 50%, transparent);
+    box-shadow: 0 0 40px -6px color-mix(in oklab, var(--color-accent) 60%, transparent);
+    opacity: 0;
+    transform: scale(0.85);
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+  }
+  .overlay-icon svg {
+    width: 1.75rem;
+    height: 1.75rem;
+    fill: currentColor;
+    stroke: currentColor;
+    stroke-width: 2.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .overlay-icon .icon-play {
+    display: block;
+    margin-left: 0.2rem;
+  }
+  .reel[data-user-paused="true"] .overlay {
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  .reel[data-user-paused="true"] .overlay-icon {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .stage:hover .overlay-icon {
+    border-color: var(--color-accent);
+  }
+  .seek {
+    --progress: 0;
+    height: 1.25rem;
+    cursor: pointer;
+    appearance: none;
+    background: transparent;
+  }
+  .seek::-webkit-slider-runnable-track {
+    height: 0.25rem;
+    border-radius: 9999px;
+    background: linear-gradient(
+      to right,
+      var(--color-accent) calc(var(--progress) * 100%),
+      var(--color-line) calc(var(--progress) * 100%)
+    );
+  }
+  .seek::-moz-range-track {
+    height: 0.25rem;
+    border-radius: 9999px;
+    background: var(--color-line);
+  }
+  .seek::-moz-range-progress {
+    height: 0.25rem;
+    border-radius: 9999px;
+    background: var(--color-accent);
+  }
+  .seek::-webkit-slider-thumb {
+    appearance: none;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-top: -0.3125rem;
+    border-radius: 9999px;
+    background: white;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 45%, transparent);
+    transition: transform 0.15s;
+  }
+  .seek::-moz-range-thumb {
+    width: 0.875rem;
+    height: 0.875rem;
+    border: 0;
+    border-radius: 9999px;
+    background: white;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 45%, transparent);
+  }
+  .seek:hover::-webkit-slider-thumb,
+  .seek:active::-webkit-slider-thumb {
+    transform: scale(1.2);
+  }
+  .seek:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+    border-radius: 9999px;
+  }
+  .chapter {
+    border-radius: 9999px;
+    border: 1px solid var(--color-line);
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    transition:
+      border-color 0.2s,
+      color 0.2s;
+  }
+  .chapter:hover,
+  .chapter[aria-current="true"] {
+    border-color: color-mix(in oklab, var(--color-accent) 50%, transparent);
+    color: var(--color-accent);
+  }
+</style>
+
+<script>
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  for (const root of document.querySelectorAll<HTMLElement>("[data-reel]")) {
+    const video = root.querySelector<HTMLVideoElement>("[data-video]")!;
+    const toggle = root.querySelector<HTMLButtonElement>("[data-toggle]")!;
+    const seek = root.querySelector<HTMLInputElement>("[data-seek]")!;
+    const timeLabel = root.querySelector<HTMLElement>("[data-time]")!;
+    const chapters = [...root.querySelectorAll<HTMLButtonElement>("[data-chapter]")];
+    const starts = chapters.map((chapter) => Number(chapter.dataset.start));
+
+    let userPaused = reducedMotion;
+    let visible = false;
+    let scrubbing = false;
+
+    const clock = (seconds: number) => {
+      const whole = Math.max(0, Math.floor(seconds));
+      return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, "0")}`;
+    };
+
+    const renderTime = (time: number) => {
+      const ratio = video.duration ? time / video.duration : 0;
+      seek.style.setProperty("--progress", String(ratio));
+      const text = video.duration ? `${clock(time)} / ${clock(video.duration)}` : clock(time);
+      timeLabel.textContent = text;
+      seek.setAttribute("aria-valuetext", text);
+    };
+
+    const sync = () => {
+      const shouldPlay = !userPaused && visible && !document.hidden;
+      if (shouldPlay && video.paused) void video.play().catch(() => {});
+      else if (!shouldPlay && !video.paused) video.pause();
+      root.dataset.userPaused = String(userPaused);
+      toggle.setAttribute("aria-pressed", String(userPaused));
+      toggle.setAttribute("aria-label", userPaused ? "Play product reel" : "Pause product reel");
+    };
+
+    video.addEventListener("timeupdate", () => {
+      const time = video.currentTime;
+      if (!scrubbing) {
+        seek.value = String(video.duration ? Math.round((time / video.duration) * 1000) : 0);
+        renderTime(time);
+      }
+      let active = -1;
+      starts.forEach((start, i) => {
+        if (time >= start) active = i;
+      });
+      chapters.forEach((chapter, i) => chapter.setAttribute("aria-current", String(i === active)));
+    });
+
+    video.addEventListener("loadedmetadata", () => renderTime(video.currentTime));
+
+    const seekTo = () => {
+      if (!video.duration) return;
+      const time = (Number(seek.value) / 1000) * video.duration;
+      video.currentTime = time;
+      renderTime(time);
+    };
+
+    seek.addEventListener("pointerdown", () => {
+      scrubbing = true;
+    });
+    seek.addEventListener("input", seekTo);
+    seek.addEventListener("change", () => {
+      seekTo();
+      scrubbing = false;
+    });
+    seek.addEventListener("pointerup", () => {
+      scrubbing = false;
+    });
+    seek.addEventListener("keydown", (event) => {
+      const jumps: Record<string, number> = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5, PageUp: 15, PageDown: -15 };
+      if (!(event.key in jumps) || !video.duration) return;
+      event.preventDefault();
+      const time = Math.min(video.duration, Math.max(0, video.currentTime + (jumps[event.key] ?? 0)));
+      video.currentTime = time;
+      seek.value = String(Math.round((time / video.duration) * 1000));
+      renderTime(time);
+    });
+    seek.addEventListener("focus", () => {
+      if (video.readyState === 0) video.load();
+    });
+
+    const overlay = root.querySelector<HTMLButtonElement>("[data-overlay]")!;
+
+    const togglePlayback = () => {
+      userPaused = !userPaused;
+      sync();
+    };
+
+    toggle.addEventListener("click", togglePlayback);
+    video.addEventListener("click", togglePlayback);
+    overlay.addEventListener("click", togglePlayback);
+
+    chapters.forEach((chapter, i) =>
+      chapter.addEventListener("click", () => {
+        video.currentTime = starts[i] ?? 0;
+        userPaused = false;
+        sync();
+      }),
+    );
+
+    new IntersectionObserver(
+      (entries) => {
+        const latest = entries[entries.length - 1];
+        const nowVisible = Boolean(latest && latest.intersectionRatio >= 0.25);
+        if (nowVisible === visible) return;
+        visible = nowVisible;
+        sync();
+      },
+      { threshold: [0, 0.25, 0.5] },
+    ).observe(root);
+
+    document.addEventListener("visibilitychange", sync);
+    sync();
+  }
+</script>

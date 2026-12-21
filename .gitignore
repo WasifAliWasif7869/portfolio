@@ -1,0 +1,7 @@
+node_modules
+dist
+.astro
+.DS_Store
+reel/clips
+reel/public/c2
+reel/out
