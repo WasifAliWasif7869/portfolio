@@ -1,9 +1,9 @@
 export const site = {
   name: "Wasif Ali",
-  role: "Senior Full Stack Engineer",
-  headline: "Senior Full Stack Engineer — MERN, SaaS & Performance",
+  role: "Full Stack Engineer",
+  headline: "Full Stack Engineer — MERN, SaaS & Performance",
   description:
-    "Wasif Ali is a senior full stack engineer with 3.5 years on the MERN stack (MongoDB, Express, React, Node.js) and Next.js, building fast, observable SaaS products with Redis, BullMQ, OpenTelemetry and CI/CD.",
+    "Wasif Ali is a full stack engineer with 3.5 years on the MERN stack (MongoDB, Express, React, Node.js) and Next.js, building fast, observable SaaS products with Redis, BullMQ, OpenTelemetry and CI/CD.",
   email: "wasifaliwasif7869@gmail.com",
   phone: "+923072684137",
   phoneDisplay: "+92 307 2684137",
@@ -20,7 +20,7 @@ export const experience = [
     period: "Dec 2024 — Present",
     duration: "2 years",
     summary:
-      "Senior engineer on Prompt Privacy, a multi-tenant AI privacy and governance SaaS. Top committer on the frontend platform (3,600+ commits) and owner of the shared component library.",
+      "Engineer on Prompt Privacy, a multi-tenant AI privacy and governance SaaS. Top committer on the frontend platform (3,600+ commits) and owner of the shared component library.",
     points: [
       "Set up the pnpm workspaces monorepo that unified the user and admin portals, removing duplicated code and work between the two apps.",
       "Extracted 5 shared packages into a versioned library (Changesets + Storybook + GitLab release pipeline) consumed by both portals.",

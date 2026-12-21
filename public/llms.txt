@@ -1,6 +1,6 @@
-# Wasif Ali — Senior Full Stack Engineer
+# Wasif Ali — Full Stack Engineer
 
-> Senior full stack engineer with 3.5 years on the MERN stack (MongoDB, Express, React, Node.js) and Next.js: 2 years as a senior software engineer at Spark AI, 1.5 years freelancing. Focus: SaaS, performance, Redis caching, BullMQ queues, OpenTelemetry observability, CI/CD and AI-driven engineering.
+> Full stack engineer with 3.5 years on the MERN stack (MongoDB, Express, React, Node.js) and Next.js: 2 years at Spark AI, 1.5 years freelancing. Focus: SaaS, performance, Redis caching, BullMQ queues, OpenTelemetry observability, CI/CD and AI-driven engineering.
 
 ## Projects
 - [Prompt Privacy](https://portfolio.wasifali.net/projects/prompt-privacy): multi-tenant AI privacy and governance SaaS (Next.js 16, React 19, TypeScript 7, Django, Celery, Redis, OpenTelemetry, GitLab CI).

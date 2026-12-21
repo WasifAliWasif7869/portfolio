@@ -1,11 +1,11 @@
 # Wasif Ali
-**Senior Full-Stack Engineer · MERN, Next.js & SaaS**
+**Full-Stack Engineer · MERN, Next.js & SaaS**
 
 Lahore, Pakistan · [wasifaliwasif7869@gmail.com](mailto:wasifaliwasif7869@gmail.com) · [+92 307 2684137](tel:+923072684137) · [portfolio.wasifali.net](https://portfolio.wasifali.net) · [github.com/WasifAliWasif7869](https://github.com/WasifAliWasif7869) · [linkedin.com/in/wasif-ali-wasif](https://www.linkedin.com/in/wasif-ali-wasif)
 
 ## Summary
 
-Senior full-stack engineer with 3.5 years building SaaS on MERN and Next.js; frontend platform lead for Spark AI's multi-tenant AI SaaS. Builds queue-first Node.js backends with Redis, BullMQ, WebRTC and OpenTelemetry.
+Full-stack engineer with 3.5 years building SaaS on MERN and Next.js; frontend platform lead for Spark AI's multi-tenant AI SaaS. Builds queue-first Node.js backends with Redis, BullMQ, WebRTC and OpenTelemetry.
 
 ## Technical skills
 
