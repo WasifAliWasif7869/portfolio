@@ -1,5 +1,5 @@
 ---
-import { getImage } from "astro:assets";
+import { Picture } from "astro:assets";
 import poster from "../assets/reel/poster.png";
 
 const reelChapters = [
@@ -8,8 +8,6 @@ const reelChapters = [
   { label: "Remote browser · WebRTC", start: 93.6 },
   { label: "StockSync", start: 119.7 },
 ];
-
-const posterImage = await getImage({ src: poster, width: 1920, format: "webp", quality: 85 });
 ---
 
 <section class="reel group/reel" aria-label="Product reel" data-reel>
@@ -23,16 +21,26 @@ const posterImage = await getImage({ src: poster, width: 1920, format: "webp", q
       <p class="min-w-0 flex-1 truncate rounded-md bg-black/30 px-3 py-1 text-center font-mono text-xs text-muted">wasifali.net/reel</p>
       <span class="hidden rounded-full border border-accent/40 px-2 py-0.5 text-[11px] text-accent sm:inline">2:50 reel</span>
     </div>
-    <div class="stage relative">
+    <div class="stage relative bg-ink">
+    <Picture
+      src={poster}
+      alt=""
+      widths={[480, 640, 800, 960, 1280, 1600, 1920]}
+      sizes="(min-width: 1024px) 958px, calc(100vw - 42px)"
+      formats={["avif", "webp"]}
+      quality={85}
+      loading="eager"
+      fetchpriority="high"
+      class="absolute inset-0 block h-full w-full"
+    />
     <video
-      class="block aspect-[16/10] h-auto w-full cursor-pointer bg-ink"
+      class="relative block aspect-[16/10] h-auto w-full cursor-pointer"
       width="1920"
       height="1200"
       muted
       loop
       playsinline
       preload="none"
-      poster={posterImage.src}
       aria-label="2 minute 50 second product reel: Prompt Privacy chat, roles and audit logs; CloudVault upload, Smart Search, streamed AI chat, analytics and remote browser isolation over WebRTC; then StockSync sales, roles, audit log and reports"
       data-video
     >

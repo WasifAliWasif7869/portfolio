@@ -9,7 +9,7 @@ const {
   label,
   shots,
   eager = false,
-  sizes = "(min-width: 1024px) 960px, 100vw",
+  sizes = "(min-width: 1024px) 958px, calc(100vw - 42px)",
   interval = 4500,
 } = Astro.props;
 ---
@@ -57,7 +57,7 @@ const {
             <Picture
               src={shot.src}
               alt={shot.alt}
-              widths={[640, 960, 1440, 1920, 2880]}
+              widths={[480, 560, 640, 720, 800, 960, 1120, 1280, 1440, 1600, 1920, 2400, 2880]}
               sizes={sizes}
               formats={["avif", "webp"]}
               quality={88}
