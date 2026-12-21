@@ -74,21 +74,36 @@ const links = [
 
   if (sections.length) {
     const visible = new Map<string, number>();
+    const last = sections[sections.length - 1]!;
+    const update = () => {
+      let current = "";
+      let best = 0;
+      for (const [id, ratio] of visible) {
+        if (ratio > best) {
+          best = ratio;
+          current = id;
+        }
+      }
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (atBottom && last.getBoundingClientRect().top < window.innerHeight) current = last.id;
+      for (const link of links) link.setAttribute("aria-current", String(link.dataset.sectionLink === current));
+    };
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) visible.set(entry.target.id, entry.isIntersecting ? entry.intersectionRect.height : 0);
-        let current = "";
-        let best = 0;
-        for (const [id, ratio] of visible) {
-          if (ratio > best) {
-            best = ratio;
-            current = id;
-          }
-        }
-        for (const link of links) link.setAttribute("aria-current", String(link.dataset.sectionLink === current));
+        update();
       },
       { threshold: Array.from({ length: 21 }, (_, i) => i / 20), rootMargin: "-64px 0px -35% 0px" },
     );
     for (const section of sections) observer.observe(section);
+    let frame = 0;
+    window.addEventListener(
+      "scroll",
+      () => {
+        cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(update);
+      },
+      { passive: true },
+    );
   }
 </script>
