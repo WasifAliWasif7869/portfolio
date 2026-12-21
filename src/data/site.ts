@@ -20,7 +20,7 @@ export const experience = [
     period: "Dec 2024 — Present",
     duration: "2 years",
     summary:
-      "Engineer on Prompt Privacy, a multi-tenant AI privacy and governance SaaS. Top committer on the frontend platform (3,600+ commits) and owner of the shared component library.",
+      "Frontend engineer on Prompt Privacy, a multi-tenant AI privacy and governance SaaS. Top committer on the frontend platform (3,600+ commits) and owner of the shared component library.",
     points: [
       "Set up the pnpm workspaces monorepo that unified the user and admin portals, removing duplicated code and work between the two apps.",
       "Extracted 5 shared packages into a versioned library (Changesets + Storybook + GitLab release pipeline) consumed by both portals.",

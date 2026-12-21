@@ -118,7 +118,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        title: "Backend (team-owned, contributed)",
+        title: "Backend (built by the backend team)",
         points: [
           "Django REST Framework with django-tenants — schema-per-tenant PostgreSQL",
           "pgvector for embeddings, Neo4j for conversation graphs",
@@ -136,7 +136,7 @@ export const projects: Project[] = [
     ],
     stack: [
       { group: "Frontend", items: ["Next.js 16", "React 19", "TypeScript 7", "Tailwind CSS", "React Query", "Redux Toolkit", "next-intl"] },
-      { group: "Backend", items: ["Django REST", "PostgreSQL", "pgvector", "Neo4j", "Celery", "Redis"] },
+      { group: "Backend (team)", items: ["Django REST", "PostgreSQL", "pgvector", "Neo4j", "Celery", "Redis"] },
       { group: "Ops", items: ["GitLab CI/CD", "Docker", "Google Cloud", "OpenTelemetry", "Grafana Tempo"] },
       { group: "Quality", items: ["Playwright", "Vitest", "oxlint", "Storybook", "Husky"] },
     ],
@@ -144,7 +144,7 @@ export const projects: Project[] = [
   {
     slug: "cloud-vault",
     name: "CloudVault",
-    kind: "Hobby project · solo build",
+    kind: "Personal project · my most complex build",
     role: "Sole engineer — design, backend, frontend, infrastructure",
     period: "2026",
     repo: "https://github.com/WasifAliWasif7869/cloud-vault",

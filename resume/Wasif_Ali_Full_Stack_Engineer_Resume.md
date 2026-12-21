@@ -36,18 +36,11 @@ Full-stack engineer with 3.5 years building SaaS on MERN and Next.js; frontend p
 
 ## Selected projects
 
-### Prompt Privacy — Multi-tenant AI privacy SaaS · Spark AI
+### Prompt Privacy — Multi-tenant AI privacy SaaS · frontend, Spark AI
 *2024 – now* · [case study](https://portfolio.wasifali.net/projects/prompt-privacy)
 
 - Private AI chat across ChatGPT, Claude, Gemini and more, with sensitive data encrypted and under policy.
 - Agent Studio and marketplace, RAG over company documents, data governance, CTEM risk and Stripe billing.
-
-### StockSync — Retail inventory and sales ERP · in production
-*2026* · [github.com/WasifAliWasif7869/stock-sync](https://github.com/WasifAliWasif7869/stock-sync)
-
-- Built solo on Next.js, Prisma and PostgreSQL: 28 models, 20+ modules, 174 products live.
-- Transactions and decimal math keep stock, ledgers and profit exact; server-side permission checks.
-- GitHub Actions CI/CD to a self-hosted server with a health-check gate; installable, phone-first PWA.
 
 ### CloudVault — Cloud file vault with AI search · open source
 *2026* · [github.com/WasifAliWasif7869/cloud-vault](https://github.com/WasifAliWasif7869/cloud-vault)
@@ -55,6 +48,13 @@ Full-stack engineer with 3.5 years building SaaS on MERN and Next.js; frontend p
 - Express 5 / MongoDB API with 16 BullMQ queues (media, embeddings, Drive sync) and idempotent jobs.
 - Resumable uploads to Cloudflare R2, adaptive HLS video via FFmpeg, and browser isolation over WebRTC.
 - Semantic search in Qdrant, an AI assistant with model fallback, and OpenTelemetry tracing end to end.
+
+### StockSync — Retail inventory and sales ERP · in production
+*2026* · [github.com/WasifAliWasif7869/stock-sync](https://github.com/WasifAliWasif7869/stock-sync)
+
+- Built solo on Next.js, Prisma and PostgreSQL: 28 models, 20+ modules, 174 products live.
+- Transactions and decimal math keep stock, ledgers and profit exact; server-side permission checks.
+- GitHub Actions CI/CD to a self-hosted server with a health-check gate; installable, phone-first PWA.
 
 ## Education
 
