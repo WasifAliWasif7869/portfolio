@@ -101,6 +101,8 @@
 
     const draw = () => {
       context.clearRect(0, 0, width, height);
+      const light = document.documentElement.dataset.theme === "light";
+      const base: Rgb = light ? [71, 85, 105] : [220, 228, 245];
       const energy = Math.min(1, scrollVelocity / 18);
       const linkAlpha = 0.5 + energy * 0.2;
       context.lineWidth = 1.25;
@@ -128,7 +130,7 @@
         }
       }
       for (const point of points) {
-        context.fillStyle = rgba(mix([220, 228, 245], tint, 0.7), 0.55 + point.depth * 0.45);
+        context.fillStyle = rgba(mix(base, tint, light ? 0.45 : 0.7), 0.55 + point.depth * 0.45);
         context.beginPath();
         context.arc(point.x, point.y, point.r * (0.7 + point.depth * 0.5), 0, Math.PI * 2);
         context.fill();
@@ -162,6 +164,7 @@
     );
 
     if (reducedMotion) {
+      new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
       let pending = 0;
       window.addEventListener(
         "scroll",

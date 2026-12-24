@@ -1,4 +1,8 @@
 import type { ImageMetadata } from "astro";
+import cvDesktopLight from "../assets/projects/cloudvault/light/desktop.png";
+import cvLandingLight from "../assets/projects/cloudvault/light/landing.png";
+import cvSigninLight from "../assets/projects/cloudvault/light/signin.png";
+import cvWorkspaceLight from "../assets/projects/cloudvault/light/workspace.png";
 import cvAnalytics from "../assets/projects/cloudvault/analytics.png";
 import cvChat from "../assets/projects/cloudvault/chat.png";
 import cvDesktop from "../assets/projects/cloudvault/desktop.png";
@@ -8,6 +12,13 @@ import cvRbi from "../assets/projects/cloudvault/rbi.png";
 import cvSearch from "../assets/projects/cloudvault/smart-search.png";
 import cvSignin from "../assets/projects/cloudvault/signin.png";
 import cvWorkspace from "../assets/projects/cloudvault/workspace.png";
+import ppAccountLight from "../assets/projects/promptprivacy/light/account-overview.png";
+import ppAgentsLight from "../assets/projects/promptprivacy/light/agent-marketplace.png";
+import ppAlertsLight from "../assets/projects/promptprivacy/light/observability.png";
+import ppChatLight from "../assets/projects/promptprivacy/light/chat.png";
+import ppLoginLight from "../assets/projects/promptprivacy/light/login.png";
+import ppLogsLight from "../assets/projects/promptprivacy/light/logs.png";
+import ppRolesLight from "../assets/projects/promptprivacy/light/roles.png";
 import ppAccount from "../assets/projects/promptprivacy/account-overview.png";
 import ppAgents from "../assets/projects/promptprivacy/agent-marketplace.png";
 import ppChat from "../assets/projects/promptprivacy/chat.png";
@@ -15,6 +26,15 @@ import ppLogin from "../assets/projects/promptprivacy/login.png";
 import ppLogs from "../assets/projects/promptprivacy/logs.png";
 import ppAlerts from "../assets/projects/promptprivacy/observability.png";
 import ppRoles from "../assets/projects/promptprivacy/roles.png";
+import ssAuditLight from "../assets/projects/stocksync/light/audit.png";
+import ssCatalogLight from "../assets/projects/stocksync/light/catalog.png";
+import ssDashboardLight from "../assets/projects/stocksync/light/dashboard.png";
+import ssLoginLight from "../assets/projects/stocksync/light/login.png";
+import ssProductsLight from "../assets/projects/stocksync/light/products.png";
+import ssProfitLight from "../assets/projects/stocksync/light/profit.png";
+import ssRolesLight from "../assets/projects/stocksync/light/roles.png";
+import ssSalesLight from "../assets/projects/stocksync/light/sales.png";
+import ssStorefrontLight from "../assets/projects/stocksync/light/storefront.png";
 import ssAudit from "../assets/projects/stocksync/audit.png";
 import ssCatalog from "../assets/projects/stocksync/catalog.png";
 import ssDashboard from "../assets/projects/stocksync/dashboard.png";
@@ -25,7 +45,7 @@ import ssRoles from "../assets/projects/stocksync/roles.png";
 import ssSales from "../assets/projects/stocksync/sales.png";
 import ssStorefront from "../assets/projects/stocksync/storefront.png";
 
-export type Shot = { src: ImageMetadata; alt: string; caption: string; url: string; signedIn: boolean };
+export type Shot = { src: ImageMetadata; light?: ImageMetadata; alt: string; caption: string; url: string; signedIn: boolean };
 
 export type Project = {
   slug: string;
@@ -58,13 +78,13 @@ export const projects: Project[] = [
     seoDescription:
       "Case study: how Wasif Ali built the Prompt Privacy frontend platform — a pnpm monorepo for the user and admin portals, shared @pp/* packages, Next.js 16 and TypeScript 7 upgrades, and streaming AI chat for a multi-tenant AI governance SaaS.",
     screens: [
-      { src: ppChat, url: "console.promptprivacy.com/chat/assistant", signedIn: true, caption: "Private AI chat across multiple LLMs — history blurred for privacy", alt: "Prompt Privacy chat screen with model picker, voice input and a blurred conversation history" },
-      { src: ppAccount, url: "console.promptprivacy.com/account/overview", signedIn: true, caption: "Tenant admin overview — licensed users, token usage and engagement", alt: "Prompt Privacy account overview with licensed users, tokens used, token usage chart and engagement stats" },
-      { src: ppAgents, url: "console.promptprivacy.com/agent-studio/agent-marketplace", signedIn: true, caption: "Agent Studio marketplace — browse and subscribe to AI agents", alt: "Prompt Privacy agent marketplace listing brainstorming, business intelligence, code and media agents" },
-      { src: ppRoles, url: "console.promptprivacy.com/account/iam/users/manage-roles", signedIn: true, caption: "IAM — default and custom roles per tenant", alt: "Prompt Privacy manage roles screen listing default roles and custom roles" },
-      { src: ppLogs, url: "console.promptprivacy.com/account/logs", signedIn: true, caption: "Audit logs with level, type and outcome — identifiers blurred", alt: "Prompt Privacy logs table with level, date, type and action columns; IDs and descriptions blurred" },
-      { src: ppAlerts, url: "console.promptprivacy.com/observability/alerts/list", signedIn: true, caption: "Observability — security alerts by IP, domain, anomaly and vulnerability", alt: "Prompt Privacy observability alerts list with alert IDs, priority and status" },
-      { src: ppLogin, url: "console.promptprivacy.com/auth/login", signedIn: false, caption: "Sign in with email, Google or Microsoft", alt: "Prompt Privacy dark-mode sign-in page with Google and Microsoft single sign-on" },
+      { src: ppChat, light: ppChatLight, url: "console.promptprivacy.com/chat/assistant", signedIn: true, caption: "Private AI chat across multiple LLMs — history blurred for privacy", alt: "Prompt Privacy chat screen with model picker, voice input and a blurred conversation history" },
+      { src: ppAccount, light: ppAccountLight, url: "console.promptprivacy.com/account/overview", signedIn: true, caption: "Tenant admin overview — licensed users, token usage and engagement", alt: "Prompt Privacy account overview with licensed users, tokens used, token usage chart and engagement stats" },
+      { src: ppAgents, light: ppAgentsLight, url: "console.promptprivacy.com/agent-studio/agent-marketplace", signedIn: true, caption: "Agent Studio marketplace — browse and subscribe to AI agents", alt: "Prompt Privacy agent marketplace listing brainstorming, business intelligence, code and media agents" },
+      { src: ppRoles, light: ppRolesLight, url: "console.promptprivacy.com/account/iam/users/manage-roles", signedIn: true, caption: "IAM — default and custom roles per tenant", alt: "Prompt Privacy manage roles screen listing default roles and custom roles" },
+      { src: ppLogs, light: ppLogsLight, url: "console.promptprivacy.com/account/logs", signedIn: true, caption: "Audit logs with level, type and outcome — identifiers blurred", alt: "Prompt Privacy logs table with level, date, type and action columns; IDs and descriptions blurred" },
+      { src: ppAlerts, light: ppAlertsLight, url: "console.promptprivacy.com/observability/alerts/list", signedIn: true, caption: "Observability — security alerts by IP, domain, anomaly and vulnerability", alt: "Prompt Privacy observability alerts list with alert IDs, priority and status" },
+      { src: ppLogin, light: ppLoginLight, url: "console.promptprivacy.com/auth/login", signedIn: false, caption: "Sign in with email, Google or Microsoft", alt: "Prompt Privacy sign-in page with Google and Microsoft single sign-on" },
     ],
     stats: [
       { value: "3,600+", label: "commits — top contributor" },
@@ -154,15 +174,15 @@ export const projects: Project[] = [
     seoDescription:
       "Case study: CloudVault, a MERN-stack cloud vault built solo by Wasif Ali with Express 5, MongoDB, Redis, 16 BullMQ queues, Socket.IO, Qdrant semantic search, OpenTelemetry and Grafana observability.",
     screens: [
-      { src: cvDesktop, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "A desktop in the browser — Files, Browser, Smart Search, AI chat and Analytics as apps", alt: "CloudVault desktop with app icons for Files, Browser, Smart Search, Chat with AI, Analytics and Account Settings" },
+      { src: cvDesktop, light: cvDesktopLight, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "A desktop in the browser — Files, Browser, Smart Search, AI chat and Analytics as apps", alt: "CloudVault desktop with app icons for Files, Browser, Smart Search, Chat with AI, Analytics and Account Settings" },
       { src: cvFiles, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "Files app — uploads, video, audio and images with Google Drive in one place", alt: "CloudVault Files app maximized showing uploaded video, audio and image files" },
       { src: cvSearch, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "Smart Search — finds a video by what happens in it, with timestamps", alt: "CloudVault Smart Search showing a strong match for a bee collecting honey with scene timestamps and match reasons" },
       { src: cvChat, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "AI chat that reads your files — streamed answers with tables and file results", alt: "CloudVault Chat with AI showing a streamed answer with a suggested folder organization table" },
       { src: cvRbi, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "Remote browser isolation — Chrome in a per-user container, streamed over WebRTC", alt: "CloudVault Browser app streaming a remote Chrome session playing a YouTube video" },
       { src: cvAnalytics, url: "cloud-vault-user.wasifali.net/my-files", signedIn: true, caption: "Analytics — storage growth, ingestion, deduplication and headroom", alt: "CloudVault analytics with stored size, files added, ingestion chart and storage growth chart" },
-      { src: cvLanding, url: "cloud-vault-user.wasifali.net", signedIn: false, caption: "Landing page", alt: "CloudVault landing page showing the file workspace with folders, images, video and audio files" },
-      { src: cvWorkspace, url: "cloud-vault-user.wasifali.net/#workspace", signedIn: false, caption: "A desktop, not a file list — windowed viewers and a background upload tray", alt: "CloudVault desktop workspace illustration with draggable windows and an upload tray" },
-      { src: cvSignin, url: "cloud-vault-user.wasifali.net/auth/sign-in", signedIn: false, caption: "Sign in with Google or email — password sign-ins also need an emailed code", alt: "CloudVault sign-in page with Continue with Google and email sign-in" },
+      { src: cvLanding, light: cvLandingLight, url: "cloud-vault-user.wasifali.net", signedIn: false, caption: "Landing page", alt: "CloudVault landing page showing the file workspace with folders, images, video and audio files" },
+      { src: cvWorkspace, light: cvWorkspaceLight, url: "cloud-vault-user.wasifali.net/#workspace", signedIn: false, caption: "A desktop, not a file list — windowed viewers and a background upload tray", alt: "CloudVault desktop workspace illustration with draggable windows and an upload tray" },
+      { src: cvSignin, light: cvSigninLight, url: "cloud-vault-user.wasifali.net/auth/sign-in", signedIn: false, caption: "Sign in with Google or email — password sign-ins also need an emailed code", alt: "CloudVault sign-in page with Continue with Google and email sign-in" },
     ],
     stats: [
       { value: "16", label: "BullMQ queues" },
@@ -252,15 +272,15 @@ export const projects: Project[] = [
     seoDescription:
       "Case study: StockSync, a production inventory and sales ERP built by Wasif Ali with Next.js, Prisma and PostgreSQL — atomic stock movements, true COGS and profit, role-based permissions, a public catalog, PWA and GitHub Actions CI/CD.",
     screens: [
-      { src: ssDashboard, url: "localhost:3007/dashboard", signedIn: true, caption: "Admin dashboard — revenue, COGS, gross and net profit, receivables and payables", alt: "StockSync admin dashboard with revenue, cost of goods sold, profit, inventory value and revenue charts" },
-      { src: ssProfit, url: "localhost:3007/dashboard/reports/profit", signedIn: true, caption: "Profit & loss report with margins and trend", alt: "StockSync profit and loss report showing revenue, COGS, expenses, net profit and margins with a trend chart" },
-      { src: ssSales, url: "localhost:3007/dashboard/sales", signedIn: true, caption: "Sales with per-sale gross profit, payment status and invoices", alt: "StockSync sales list with totals, gross profit, amount due, payment status and invoice numbers" },
-      { src: ssProducts, url: "localhost:3007/dashboard/products", signedIn: true, caption: "Product catalogue with cost, price and live stock status", alt: "StockSync products table with SKU, category, brand, cost, price and stock status" },
-      { src: ssRoles, url: "localhost:3007/dashboard/users", signedIn: true, caption: "Role-based access control — granular permissions per role", alt: "StockSync roles and permissions screen listing granular permissions for the admin role" },
-      { src: ssAudit, url: "localhost:3007/dashboard/audit", signedIn: true, caption: "Append-only audit log of who changed what", alt: "StockSync audit log listing sign-ins, user creation and expenses with user, action and entity" },
-      { src: ssStorefront, url: "localhost:3007", signedIn: false, caption: "Public storefront", alt: "StockSync public storefront with product, category and brand counts and shop-by-category links" },
-      { src: ssCatalog, url: "localhost:3007/products", signedIn: false, caption: "Public catalogue — prices reserved for signed-in shop keepers", alt: "StockSync public product catalogue with category tree, brand and availability filters" },
-      { src: ssLogin, url: "localhost:3007/login", signedIn: false, caption: "Admin sign-in", alt: "StockSync sign-in page" },
+      { src: ssDashboard, light: ssDashboardLight, url: "localhost:3007/dashboard", signedIn: true, caption: "Admin dashboard — revenue, COGS, gross and net profit, receivables and payables", alt: "StockSync admin dashboard with revenue, cost of goods sold, profit, inventory value and revenue charts" },
+      { src: ssProfit, light: ssProfitLight, url: "localhost:3007/dashboard/reports/profit", signedIn: true, caption: "Profit & loss report with margins and trend", alt: "StockSync profit and loss report showing revenue, COGS, expenses, net profit and margins with a trend chart" },
+      { src: ssSales, light: ssSalesLight, url: "localhost:3007/dashboard/sales", signedIn: true, caption: "Sales with per-sale gross profit, payment status and invoices", alt: "StockSync sales list with totals, gross profit, amount due, payment status and invoice numbers" },
+      { src: ssProducts, light: ssProductsLight, url: "localhost:3007/dashboard/products", signedIn: true, caption: "Product catalogue with cost, price and live stock status", alt: "StockSync products table with SKU, category, brand, cost, price and stock status" },
+      { src: ssRoles, light: ssRolesLight, url: "localhost:3007/dashboard/users", signedIn: true, caption: "Role-based access control — granular permissions per role", alt: "StockSync roles and permissions screen listing granular permissions for the admin role" },
+      { src: ssAudit, light: ssAuditLight, url: "localhost:3007/dashboard/audit", signedIn: true, caption: "Append-only audit log of who changed what", alt: "StockSync audit log listing sign-ins, user creation and expenses with user, action and entity" },
+      { src: ssStorefront, light: ssStorefrontLight, url: "localhost:3007", signedIn: false, caption: "Public storefront", alt: "StockSync public storefront with product, category and brand counts and shop-by-category links" },
+      { src: ssCatalog, light: ssCatalogLight, url: "localhost:3007/products", signedIn: false, caption: "Public catalogue — prices reserved for signed-in shop keepers", alt: "StockSync public product catalogue with category tree, brand and availability filters" },
+      { src: ssLogin, light: ssLoginLight, url: "localhost:3007/login", signedIn: false, caption: "Admin sign-in", alt: "StockSync sign-in page" },
     ],
     stats: [
       { value: "28", label: "data models (Prisma)" },

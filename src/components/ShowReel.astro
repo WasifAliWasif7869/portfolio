@@ -11,14 +11,14 @@ const reelChapters = [
 ---
 
 <section class="reel group/reel" aria-label="Product reel" data-reel>
-  <div class="frame overflow-hidden rounded-xl border border-white/10 bg-[#0f1219] shadow-2xl shadow-black/50">
-    <div class="flex items-center gap-3 border-b border-white/10 bg-white/[0.03] px-4 py-2.5">
+  <div class="frame overflow-hidden rounded-xl border border-edge bg-chrome shadow-2xl shadow-shade/50">
+    <div class="flex items-center gap-3 border-b border-edge bg-wash px-4 py-2.5">
       <div class="flex gap-1.5" aria-hidden="true">
         <span class="size-3 rounded-full bg-[#ff5f57]"></span>
         <span class="size-3 rounded-full bg-[#febc2e]"></span>
         <span class="size-3 rounded-full bg-[#28c840]"></span>
       </div>
-      <p class="min-w-0 flex-1 truncate rounded-md bg-black/30 px-3 py-1 text-center font-mono text-xs text-muted">portfolio.wasifali.net/reel</p>
+      <p class="min-w-0 flex-1 truncate rounded-md bg-pill px-3 py-1 text-center font-mono text-xs text-muted">portfolio.wasifali.net/reel</p>
       <span class="hidden rounded-full border border-accent/40 px-2 py-0.5 text-[11px] text-accent sm:inline">2:50 reel</span>
     </div>
     <div class="stage relative bg-ink">
@@ -103,8 +103,8 @@ const reelChapters = [
     flex-shrink: 0;
     border-radius: 9999px;
     border: 1px solid var(--color-line);
-    color: white;
-    background: rgb(255 255 255 / 0.03);
+    color: var(--color-fg);
+    background: var(--color-wash);
     transition:
       border-color 0.2s,
       background 0.2s;
@@ -142,7 +142,7 @@ const reelChapters = [
     width: 4.5rem;
     height: 4.5rem;
     border-radius: 9999px;
-    color: white;
+    color: var(--color-fg);
     background: rgb(10 15 28 / 0.55);
     border: 1px solid color-mix(in oklab, var(--color-accent) 50%, transparent);
     box-shadow: 0 0 40px -6px color-mix(in oklab, var(--color-accent) 60%, transparent);
